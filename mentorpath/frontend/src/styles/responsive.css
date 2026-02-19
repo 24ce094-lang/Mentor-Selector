@@ -1,0 +1,83 @@
+/* Responsive Design Utilities */
+
+@media (max-width: 1200px) {
+  .container {
+    max-width: 960px;
+  }
+}
+
+@media (max-width: 992px) {
+  .container {
+    max-width: 740px;
+  }
+
+  .hide-lg {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    max-width: 100%;
+    padding: 0 16px;
+  }
+
+  .hide-md {
+    display: none;
+  }
+
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: 1fr !important;
+  }
+
+  .flex-md-col {
+    flex-direction: column;
+  }
+
+  .w-md-full {
+    width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .hide-sm {
+    display: none;
+  }
+
+  .text-sm {
+    font-size: 0.875rem;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  .flex-sm-col {
+    flex-direction: column;
+  }
+
+  .mt-sm-2 {
+    margin-top: 16px;
+  }
+
+  .px-sm-2 {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
+
+/* Tablet and Above */
+@media (min-width: 768px) {
+  .show-md {
+    display: block;
+  }
+}
+
+/* Desktop and Above */
+@media (min-width: 1024px) {
+  .show-lg {
+    display: block;
+  }
+}

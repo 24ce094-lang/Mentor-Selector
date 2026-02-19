@@ -1,0 +1,438 @@
+🔧 MENTORPATH - COMPLETE SETUP & INSTALLATION GUIDE
+
+================================================================================
+PREREQUISITES INSTALLATION
+================================================================================
+
+1. NODE.JS & NPM
+   - Download: https://nodejs.org/ (LTS version recommended)
+   - Verify: node -v && npm -v
+   - Required: Node 16+ and npm 8+
+
+2. PYTHON
+   - Download: https://www.python.org/downloads/ (3.9+)
+   - Verify: python --version
+   - Required for scraper component
+
+3. MONGODB
+   Option A - Local Installation:
+   - Download: https://www.mongodb.com/try/download/community
+   - Install and run MongoDB service
+   - Verify: mongosh
+   
+   Option B - MongoDB Atlas (Cloud):
+   - Sign up: https://www.mongodb.com/cloud/atlas
+   - Create cluster
+   - Get connection string
+   - Update MONGODB_URI in .env
+
+4. DOCKER & DOCKER COMPOSE
+   - Download: https://www.docker.com/products/docker-desktop
+   - Verify: docker --version && docker-compose --version
+   - Required for OpenSearch & search engine
+
+5. GIT
+   - Download: https://git-scm.com/download
+   - Verify: git --version
+
+================================================================================
+STEP 1: BACKEND SETUP
+================================================================================
+
+cd mentorpath/backend
+
+1. Install Dependencies
+   npm install
+
+2. Create Environment File
+   cp .env.example .env
+
+3. Configure .env File
+   Edit backend/.env and set:
+   
+   MONGODB_URI=mongodb://localhost:27017/mentorpath
+   (or use MongoDB Atlas connection string)
+   
+   PORT=5000
+   NODE_ENV=development
+   JWT_SECRET=change_this_to_random_key_in_production
+   CORS_ORIGIN=http://localhost:5173
+   SEARCH_ENGINE_URL=http://localhost:9200
+
+4. Verify Installation
+   npm run lint
+
+5. Start Backend Server
+   npm run dev
+   
+   Expected Output:
+   🚀 MentorPath Backend Server running on port 5000
+   📍 Environment: development
+   🔗 Database: mentorpath
+
+6. Test API
+   Open browser: http://localhost:5000/health
+   Expected Response: { "status": "OK", "message": "MentorPath Backend is running" }
+
+================================================================================
+STEP 2: FRONTEND SETUP
+================================================================================
+
+cd mentorpath/frontend
+
+1. Install Dependencies
+   npm install
+
+2. Create Environment File
+   cp .env.example .env
+
+3. Configure .env File
+   Edit frontend/.env and set:
+   
+   VITE_API_BASE_URL=http://localhost:5000/api
+   VITE_APP_NAME=MentorPath
+   VITE_APP_VERSION=1.0.0
+
+4. Start Frontend Development Server
+   npm run dev
+   
+   Expected Output:
+   VITE v[version] ready in [time] ms
+   ➜ Local: http://localhost:5173/
+
+5. Open in Browser
+   Navigate to: http://localhost:5173
+   You should see the MentorPath home page with professional design
+
+6. Build for Production
+   npm run build
+   Output: dist/ folder ready for deployment
+
+================================================================================
+STEP 3: SEARCH ENGINE SETUP (OPENSEARCH)
+================================================================================
+
+cd mentorpath/search-engine/docker
+
+1. Start OpenSearch with Docker
+   docker-compose up -d
+
+   Expected Output:
+   Creating opensearch ... done
+   Creating opensearch-dashboards ... done
+
+2. Wait for OpenSearch to Start
+   Monitor logs: docker-compose logs -f opensearch
+   Ready when you see: "started"
+
+3. Verify OpenSearch is Running
+   curl http://localhost:9200/
+   Expected: Version and build info in response
+
+4. Initialize Search Indices
+   bash ../scripts/init-indices.sh
+   
+   Expected: Indices created successfully
+
+5. Access OpenSearch Dashboards
+   URL: http://localhost:5601
+   Configured dashboards for data visualization
+
+6. Stop OpenSearch (when needed)
+   docker-compose down
+
+7. Remove All Data and Start Fresh
+   docker-compose down -v
+   docker-compose up -d
+
+================================================================================
+STEP 4: PYTHON SCRAPER SETUP
+================================================================================
+
+cd mentorpath/scraper
+
+1. Create Virtual Environment
+   
+   Windows:
+   python -m venv venv
+   venv\Scripts\activate
+   
+   macOS/Linux:
+   python3 -m venv venv
+   source venv/bin/activate
+
+2. Upgrade pip
+   pip install --upgrade pip
+
+3. Install Dependencies
+   pip install -r requirements.txt
+   
+   Installed packages: BeautifulSoup4, Selenum, Scrapy, requests, pymongo, etc.
+
+4. Verify Installation
+   python -c "import scrapy; print(scrapy.__version__)"
+
+5. Create .env file (if needed)
+   Create scraper/.env with:
+   MONGODB_URI=mongodb://localhost:27017/mentorpath
+   LOG_LEVEL=INFO
+
+6. Run Scraper (when ready)
+   python main.py
+   (main.py to be created in scraper root)
+
+7. Deactivate Virtual Environment
+   deactivate
+
+================================================================================
+STEP 5: RUNNING THE COMPLETE APPLICATION
+================================================================================
+
+Option A: Run All Services in Separate Terminals
+
+Terminal 1 - MongoDB:
+   mongod
+   (if using local installation)
+
+Terminal 2 - OpenSearch:
+   cd mentorpath/search-engine/docker
+   docker-compose up
+
+Terminal 3 - Backend:
+   cd mentorpath/backend
+   npm run dev
+
+Terminal 4 - Frontend:
+   cd mentorpath/frontend
+   npm run dev
+
+Terminal 5 - Python Scraper:
+   cd mentorpath/scraper
+   source venv/bin/activate  # macOS/Linux
+   # venv\Scripts\activate    # Windows
+   python main.py
+
+Option B: Using Docker for Entire Stack (Advanced)
+
+   Create mentorpath/docker-compose.yml for full stack
+   docker-compose up -d
+   All services start automatically
+
+================================================================================
+TESTING & VERIFICATION
+================================================================================
+
+1. Backend API Tests
+   cd mentorpath/backend
+   npm test
+
+2. Frontend Tests
+   cd mentorpath/frontend
+   npm test
+
+3. Manual API Testing
+   Using Postman or curl:
+   
+   Test Auth Endpoint:
+   curl -X POST http://localhost:5000/api/auth/login \
+     -H "Content-Type: application/json" \
+     -d '{"email":"test@example.com","password":"password123"}'
+
+4. Frontend Functionality
+   - Navigate to http://localhost:5173
+   - Test all pages: Home, Careers, Roadmaps, Courses, Mentors, etc.
+   - Check responsive design (F12 > Toggle device toolbar)
+
+================================================================================
+TROUBLESHOOTING COMMON ISSUES
+================================================================================
+
+Issue: MongoDB Connection Failed
+Solution:
+  - Ensure MongoDB is running (mongod service)
+  - Check MONGODB_URI in .env is correct
+  - Verify MongoDB is accessible at localhost:27017
+
+Issue: CORS Error in Frontend
+Solution:
+  - Ensure CORS_ORIGIN in backend matches frontend URL
+  - Backend should have: CORS_ORIGIN=http://localhost:5173
+  - Restart backend server after changes
+
+Issue: OpenSearch Not Starting
+Solution:
+  - Check Docker Desktop is running
+  - Free up port 9200 (check: netstat -an | grep 9200)
+  - Increase Docker memory: Docker Desktop > Preferences > Resources
+
+Issue: npm install fails
+Solution:
+  - Clear cache: npm cache clean --force
+  - Delete node_modules: rm -rf node_modules
+  - Delete package-lock.json: rm package-lock.json
+  - Run: npm install again
+
+Issue: Python venv Not Found
+Solution:
+  - Ensure Python 3.9+ is installed
+  - On Windows, try: py -m venv venv
+  - On macOS/Linux, try: python3 -m venv venv
+
+Issue: Port Already in Use
+Solution:
+  Backend (5000): lsof -i :5000 (macOS/Linux) or netstat -ano | findstr :5000 (Windows)
+  Frontend (5173): lsof -i :5173 (macOS/Linux) or netstat -ano | findstr :5173 (Windows)
+  Kill process: kill -9 <PID> (macOS/Linux) or taskkill /PID <PID> /F (Windows)
+
+================================================================================
+PROJECT DEFAULT PORTS
+================================================================================
+
+Frontend       - http://localhost:5173
+Backend API    - http://localhost:5000
+API Routes     - http://localhost:5000/api
+MongoDB        - localhost:27017
+OpenSearch     - localhost:9200
+OpenSearch KB  - http://localhost:5601
+Redis Cache    - localhost:6379 (optional)
+
+================================================================================
+GIT INITIALIZATION
+================================================================================
+
+Initialize Git Repository:
+  cd mentorpath
+  git init
+  git add .
+  git commit -m "Initial commit: Complete MERN project structure"
+
+Add Remote Repository:
+  git remote add origin <your-github-url>
+  git push -u origin main
+
+================================================================================
+DEPLOYMENT CHECKLIST
+================================================================================
+
+Before deploying to production:
+
+☐ Update all environment variables
+☐ Change JWT_SECRET to strong random value
+☐ Set NODE_ENV=production
+☐ Enable HTTPS
+☐ Configure MongoDB Atlas or cloud database
+☐ Setup SendGrid/AWS SES for emails
+☐ Configure OpenSearch on cloud
+☐ Set up CI/CD pipeline (GitHub Actions, etc.)
+☐ Add monitoring and logging (LogRocket, New Relic, etc.)
+☐ Run security audit: npm audit
+☐ Test all API endpoints
+☐ Run frontend build: npm run build
+☐ Configure domain and SSL certificates
+
+================================================================================
+HELPFUL COMMANDS REFERENCE
+================================================================================
+
+Backend:
+  npm run dev              - Start development server with nodemon
+  npm run build            - Build for production
+  npm start                - Start production server
+  npm test                 - Run tests
+  npm run lint             - Run ESLint
+
+Frontend:
+  npm run dev              - Start Vite dev server
+  npm run build            - Build for production
+  npm run preview          - Preview production build
+  npm run lint             - Run ESLint
+
+Scraper:
+  pip freeze               - List installed packages
+  pip install package      - Install package
+  python script.py         - Run Python script
+
+Docker:
+  docker-compose up        - Start services
+  docker-compose down      - Stop services
+  docker-compose logs -f   - View logs
+  docker-compose restart   - Restart services
+
+Git:
+  git status               - Check status
+  git add .                - Stage all changes
+  git commit -m "message"  - Commit changes
+  git push                 - Push to remote
+
+================================================================================
+ADDITIONAL RESOURCES
+================================================================================
+
+Documentation:
+- Express: https://expressjs.com/
+- React: https://react.dev/
+- MongoDB: https://docs.mongodb.com/
+- Vite: https://vitejs.dev/
+- OpenSearch: https://opensearch.org/
+- Redux Toolkit: https://redux-toolkit.js.org/
+
+Video Tutorials:
+- MERN Stack: [Search on YouTube]
+- Docker: [Search on YouTube]
+- OpenSearch: [Search on YouTube]
+
+Community:
+- Stack Overflow: https://stackoverflow.com/
+- Reddit: r/webdev, r/learnprogramming
+- Discord Communities: Various tech Discord servers
+
+================================================================================
+NEXT STEPS: Development Guidelines
+================================================================================
+
+1. Frontend Development
+   - Create components in src/components/
+   - Use Redux slices for state management
+   - Import CSS from src/styles/
+   - Follow responsive design patterns
+   - Use custom hooks for logic reuse
+
+2. Backend Development
+   - Create controllers in src/controllers/
+   - Create services in src/services/
+   - Create models in src/models/
+   - Add validators in src/validators/
+   - Add routes in src/routes/
+   - Follow MVC pattern
+
+3. Database Schema Evolution
+   - Use MongoDB schema updates
+   - Version migrations if needed
+   - Backup before major changes
+
+4. API Development
+   - Test endpoints with Postman
+   - Document API endpoints
+   - Follow RESTful conventions
+   - Version API if necessary
+   - Use proper HTTP status codes
+
+5. Code Quality
+   - Run ESLint regularly
+   - Write unit tests
+   - Keep components/functions small
+   - Use meaningful variable names
+   - Comment complex logic
+   - Keep DRY principle
+
+================================================================================
+
+🎉 INSTALLATION COMPLETE!
+
+Your MentorPath MERN application is now set up and ready for development.
+
+Start developing and building amazing features! 🚀
+
+For questions or issues: Check PROJECT_STRUCTURE.txt for architecture overview
+
+================================================================================

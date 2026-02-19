@@ -1,0 +1,19 @@
+{
+  "settings": {
+    "number_of_shards": 1,
+    "number_of_replicas": 0
+  },
+  "mappings": {
+    "properties": {
+      "course_id": { "type": "keyword" },
+      "title": { "type": "text" },
+      "description": { "type": "text" },
+      "provider": { "type": "keyword" },
+      "level": { "type": "keyword" },
+      "price": { "type": "float" },
+      "rating": { "type": "float" },
+      "duration": { "type": "text" },
+      "tags": { "type": "keyword" }
+    }
+  }
+}
