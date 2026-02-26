@@ -16,8 +16,14 @@ const SignupPage = () => {
         localStorage.setItem('token', response.data.token);
         window.location.href = '/dashboard';
       } catch (error) {
-        console.error('Signup failed:', error);
+        if (error.response && error.response.data.message) {
+          alert(error.response.data.message);
+        } else {
+          alert("Signup failed");
+        }
       }
+
+
     }
   );
 
