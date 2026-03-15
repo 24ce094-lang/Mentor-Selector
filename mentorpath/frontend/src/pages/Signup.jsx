@@ -20,9 +20,19 @@ const SignupPage = () => {
           navigate('/login');
         }
       } catch (error) {
+
         console.error('Signup failed:', error);
         alert(error.response?.data?.message || 'Signup failed');
+
+        if (error.response && error.response.data.message) {
+          alert(error.response.data.message);
+        } else {
+          alert("Signup failed");
+        }
+
       }
+
+
     }
   );
 

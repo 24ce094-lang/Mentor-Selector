@@ -4,6 +4,7 @@ import helmet from 'helmet';
 import morgan from 'morgan';
 import { fileURLToPath } from 'url';
 import { dirname } from 'path';
+import authRoutes from './routes/authRoutes.js'
 
 import mentorSearchRoutes from './routes/mentorSearch.routes.js';
 import mentorsRoutes from './routes/mentors.routes.js';
@@ -44,6 +45,8 @@ app.get('/health', (req, res) => {
 app.get('/api', (req, res) => {
   res.json({ message: 'Welcome to MentorPath API' });
 });
+// Auth Routes
+app.use('/api/auth', authRoutes);
 
 app.use('/api/mentors', mentorsRoutes);
 app.use('/api/domains', domainsRoutes);

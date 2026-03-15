@@ -1,79 +1,47 @@
-import { User } from '../../models/User.js';
-import bcrypt from 'bcryptjs';
-import jwt from 'jsonwebtoken';
-
-const generateToken = (id) => {
-  return jwt.sign({ id }, process.env.JWT_SECRET || 'fallback_secret', {
-    expiresIn: '30d',
-  });
-};
-
 export const authController = {
+
+  // 🔐 REGISTER
   register: async (req, res) => {
     try {
-      const { firstName, lastName, email, password } = req.body;
-      const userExists = await User.findOne({ email });
-
-      if (userExists) {
-        return res.status(400).json({ message: 'User already exists' });
-      }
-
-      const salt = await bcrypt.genSalt(10);
-      const hashedPassword = await bcrypt.hash(password, salt);
-
-      const user = await User.create({
-        firstName,
-        lastName,
-        email,
-        password: hashedPassword,
-      });
-
-      res.status(201).json({
-        _id: user.id,
-        firstName: user.firstName,
-        lastName: user.lastName,
-        email: user.email,
-        token: generateToken(user._id),
-      });
+      res.json({ message: 'Register endpoint' });
     } catch (error) {
-      res.status(500).json({ error: error.message });
+      res.status(500).json({ error: error.message })
     }
   },
 
+  // 🔐 LOGIN
   login: async (req, res) => {
     try {
-      const { email, password } = req.body;
-      const user = await User.findOne({ email });
-
-      if (user && (await bcrypt.compare(password, user.password))) {
-        res.json({
-          _id: user.id,
-          firstName: user.firstName,
-          lastName: user.lastName,
-          email: user.email,
-          token: generateToken(user._id),
-        });
-      } else {
-        res.status(401).json({ message: 'Invalid email or password' });
-      }
+      res.json({ message: 'Login endpoint' });
     } catch (error) {
-      res.status(500).json({ error: error.message });
+      res.status(500).json({ error: error.message })
     }
   },
 
+  // 🔐 LOGOUT (JWT is stateless)
   logout: async (req, res) => {
     try {
-      res.json({ message: 'Logged out successfully' });
+      res.json({ message: 'Logout endpoint' });
     } catch (error) {
-      res.status(500).json({ error: error.message });
+      res.status(500).json({ error: error.message })
     }
   },
 
+  // 🔐 FORGOT PASSWORD (Basic version)
   forgotPassword: async (req, res) => {
     try {
-      res.json({ message: 'Forgot password endpoint' });
+      const { email } = req.body
+
+      const user = await User.findOne({ email })
+      if (!user) {
+        return res.status(404).json({ message: 'User not found' })
+      }
+
+      // Later we can generate reset token here
+      res.json({ message: 'Password reset link would be sent (implement email service)' })
+
     } catch (error) {
-      res.status(500).json({ error: error.message });
+      res.status(500).json({ error: error.message })
     }
   }
-};
+}

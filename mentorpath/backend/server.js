@@ -3,6 +3,7 @@ import dotenv from 'dotenv';
 import { connectDB } from './src/config/database.js';
 import cors from 'cors';
 
+
 dotenv.config();
 
 const PORT = process.env.PORT || 5000;
