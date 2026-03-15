@@ -4,8 +4,6 @@ import helmet from 'helmet';
 import morgan from 'morgan';
 import { fileURLToPath } from 'url';
 import { dirname } from 'path';
-import authRoutes from './routes/authRoutes.js'
-
 import mentorSearchRoutes from './routes/mentorSearch.routes.js';
 import mentorsRoutes from './routes/mentors.routes.js';
 import domainsRoutes from './routes/domains.routes.js';
