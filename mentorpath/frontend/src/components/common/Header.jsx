@@ -11,11 +11,10 @@ const Header = ({ user, onLogout }) => {
         <nav className="header-nav">
           <ul className="nav-list">
             <li><a href="/">Home</a></li>
-            <li><a href="/careers">Careers</a></li>
-            <li><a href="/roadmaps">Roadmaps</a></li>
+            <li><a href="/domains">Domain Discovery</a></li>
             <li><a href="/courses">Courses</a></li>
             <li><a href="/mentors">Mentors</a></li>
-            <li><a href="/certifications">Certifications</a></li>
+            <li><a href="/certifications">Certifications & Exams</a></li>
           </ul>
         </nav>
         <div className="header-user">

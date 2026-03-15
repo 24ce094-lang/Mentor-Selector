@@ -1,0 +1,52 @@
+/* domain Page Styles */
+
+.domain-discovery {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.domain-discovery h1 {
+  font-size: 2.5rem;
+  color: #1f2937;
+  margin-bottom: 32px;
+  font-weight: 700;
+}
+
+.domain-filters {
+  display: grid;
+  grid-template-columns: 1fr 200px;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.domain-filters input,
+.domain-filters select {
+  padding: 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.domain-filters input:focus,
+.domain-filters select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.domain-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+@media (max-width: 768px) {
+  .domain-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .domain-grid {
+    grid-template-columns: 1fr;
+  }
+}

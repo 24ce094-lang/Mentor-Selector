@@ -9,8 +9,8 @@ from typing import List, Dict, Any
 
 from src.common.logger import get_logger
 from src.mentors.iitb_scraper import run as run_iitb_scraper
-from src.mentors.iitd_scraper import run as run_iitd_scraper
-from src.mentors.iitk_scraper import run as run_iitk_scraper
+from src.mentors.iitr_scraper import run as run_iitr_scraper
+from src.mentors.iitgn_scraper import run as run_iitgn_scraper
 
 logger = get_logger(__name__)
 
@@ -27,13 +27,13 @@ class MentorCollector:
                 "enabled": True
             },
             {
-                "name": "IIT Delhi",
-                "scraper": run_iitd_scraper,
+                "name": "IIT Roorkee",
+                "scraper": run_iitr_scraper,
                 "enabled": True
             },
             {
-                "name": "IIT Kanpur",
-                "scraper": run_iitk_scraper,
+                "name": "IIT Gandhinagar",
+                "scraper": run_iitgn_scraper,
                 "enabled": True
             },
             # Add more institution scrapers here

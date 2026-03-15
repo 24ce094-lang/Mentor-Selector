@@ -2,8 +2,7 @@ import React from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import Home from '../pages/Home';
 import Dashboard from '../pages/Dashboard';
-import CareerDiscovery from '../pages/CareerDiscovery';
-import Roadmaps from '../pages/Roadmaps';
+import DomainDiscovery from '../pages/DomainDiscovery';
 import Courses from '../pages/Courses';
 import Mentors from '../pages/Mentors';
 import Certifications from '../pages/Certifications';
@@ -20,8 +19,7 @@ const AppRoutes = () => {
         <Route path="/login" element={<Login />} />
         <Route path="/signup" element={<Signup />} />
         <Route path="/dashboard" element={<Dashboard />} />
-        <Route path="/careers" element={<CareerDiscovery />} />
-        <Route path="/roadmaps" element={<Roadmaps />} />
+        <Route path="/domains" element={<DomainDiscovery />} />
         <Route path="/courses" element={<Courses />} />
         <Route path="/mentors" element={<Mentors />} />
         <Route path="/certifications" element={<Certifications />} />

@@ -44,20 +44,7 @@ CREATE TABLE IF NOT EXISTS courses (
     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
--- Roadmaps table
-CREATE TABLE IF NOT EXISTS roadmaps (
-    id SERIAL PRIMARY KEY,
-    title VARCHAR(255) NOT NULL,
-    description TEXT,
-    difficulty VARCHAR(50),
-    duration VARCHAR(100),
-    image_url VARCHAR(500),
-    milestones TEXT[],
-    skills TEXT[],
-    roadmap_url VARCHAR(500),
-    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
-);
+
 
 -- Certifications table
 CREATE TABLE IF NOT EXISTS certifications (
@@ -76,8 +63,8 @@ CREATE TABLE IF NOT EXISTS certifications (
     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
--- Careers table
-CREATE TABLE IF NOT EXISTS careers (
+-- Domains table
+CREATE TABLE IF NOT EXISTS domains (
     id SERIAL PRIMARY KEY,
     title VARCHAR(255) NOT NULL,
     description TEXT,
@@ -87,7 +74,7 @@ CREATE TABLE IF NOT EXISTS careers (
     level VARCHAR(50),
     required_skills TEXT[],
     recommended_skills TEXT[],
-    career_url VARCHAR(500),
+    domain_url VARCHAR(500),
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
@@ -95,9 +82,8 @@ CREATE TABLE IF NOT EXISTS careers (
 -- Create indexes for better performance
 CREATE INDEX IF NOT EXISTS idx_mentors_name ON mentors(name);
 CREATE INDEX IF NOT EXISTS idx_courses_title ON courses(title);
-CREATE INDEX IF NOT EXISTS idx_roadmaps_title ON roadmaps(title);
 CREATE INDEX IF NOT EXISTS idx_certifications_name ON certifications(name);
-CREATE INDEX IF NOT EXISTS idx_careers_title ON careers(title);
+CREATE INDEX IF NOT EXISTS idx_domains_title ON domains(title);
 """
 
 

@@ -5,17 +5,16 @@ const userSchema = new mongoose.Schema({
   lastName: { type: String, required: true },
   email: { type: String, required: true, unique: true },
   password: { type: String, required: true },
-  role: { 
-    type: String, 
-    enum: ['student', 'mentor', 'admin'], 
-    default: 'student' 
+  role: {
+    type: String,
+    enum: ['student', 'mentor', 'admin'],
+    default: 'student'
   },
   profilePicture: { type: String },
   bio: { type: String },
   phone: { type: String },
   experience: { type: Number, default: 0 },
   certifications: [{ type: mongoose.Schema.Types.ObjectId, ref: 'Certification' }],
-  roadmaps: [{ type: mongoose.Schema.Types.ObjectId, ref: 'Roadmap' }],
   courses: [{ type: mongoose.Schema.Types.ObjectId, ref: 'Course' }],
   mentors: [{ type: mongoose.Schema.Types.ObjectId, ref: 'User' }],
   isVerified: { type: Boolean, default: false },

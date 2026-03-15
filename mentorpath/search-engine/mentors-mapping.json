@@ -1,0 +1,31 @@
+{
+  "properties": {
+    "mentor_id": { "type": "keyword" },
+    "name": { 
+      "type": "text",
+      "analyzer": "mentor_ngram_analyzer",
+      "search_analyzer": "standard"
+    },
+    "institution": { 
+      "type": "keyword"
+    },
+    "domain": { 
+      "type": "keyword"
+    },
+    "designation": { 
+      "type": "text"
+    },
+    "expertise": { 
+      "type": "text",
+      "analyzer": "standard"
+    },
+    "bio": {
+      "type": "text",
+      "analyzer": "standard"
+    },
+    "image": { "type": "keyword", "index": false },
+    "profileUrl": { "type": "keyword", "index": false },
+    "isActive": { "type": "boolean" },
+    "createdAt": { "type": "date" }
+  }
+}

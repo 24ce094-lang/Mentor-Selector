@@ -248,7 +248,7 @@ async def scrape_iitb():
         # Process collected cards
         unique_urls = set()
 
-        for card in cards_to_process:
+        for card in cards_to_process:   
             if card["profile_url"] in unique_urls:
                 continue
             unique_urls.add(card["profile_url"])

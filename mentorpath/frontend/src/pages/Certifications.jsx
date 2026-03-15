@@ -4,9 +4,9 @@ import '../styles/pages/certifications.css';
 const CertificationsPage = () => {
   return (
     <main className="certifications-page">
-      <h1>Certifications</h1>
+      <h1>Certifications & Exams</h1>
       <div className="cert-filters">
-        <input type="text" placeholder="Search certifications..." />
+        <input type="text" placeholder="Search certifications & exams..." />
         <select>
           <option>All Providers</option>
           <option>AWS</option>
@@ -15,7 +15,7 @@ const CertificationsPage = () => {
         </select>
       </div>
       <div className="cert-grid">
-        {/* Certification cards will be rendered here */}
+        {/* Certification & Exam cards will be rendered here */}
       </div>
     </main>
   );

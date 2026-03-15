@@ -1,0 +1,149 @@
+[
+    {
+        "name": "Prof. Abhishek Srivastava",
+        "designation": "Professor",
+        "profile_url": "http://www.iiti.ac.in/people/~asrivastava",
+        "institution": "IIT Indore",
+        "source": "scraped"
+    },
+    {
+        "name": "Prof. Aruna Tiwari",
+        "designation": "Professor",
+        "profile_url": "http://iiti.ac.in/people/~artiwari/",
+        "institution": "IIT Indore",
+        "source": "scraped"
+    },
+    {
+        "name": "Prof. Anirban Sengupta",
+        "designation": "Professor",
+        "profile_url": "http://www.iiti.ac.in/people/~asengupt",
+        "institution": "IIT Indore",
+        "source": "scraped"
+    },
+    {
+        "name": "Prof. Surya Prakash",
+        "designation": "Professor",
+        "profile_url": "http://www.iiti.ac.in/people/~surya",
+        "institution": "IIT Indore",
+        "source": "scraped"
+    },
+    {
+        "name": "Prof. Somnath Dey",
+        "designation": "Professor",
+        "profile_url": "http://www.iiti.ac.in/people/~somnathd",
+        "institution": "IIT Indore",
+        "source": "scraped"
+    },
+    {
+        "name": "Prof. Kapil Ahuja",
+        "designation": "Professor",
+        "profile_url": "http://www.iiti.ac.in/people/~kahuja/",
+        "institution": "IIT Indore",
+        "source": "scraped"
+    },
+    {
+        "name": "Prof. Gourinath Banda",
+        "designation": "Professor",
+        "profile_url": "http://people.iiti.ac.in/~gourinath/",
+        "institution": "IIT Indore",
+        "source": "scraped"
+    },
+    {
+        "name": "Prof. Neminath Hubballi",
+        "designation": "Professor",
+        "profile_url": "https://neminath.profiles.iiti.ac.in/",
+        "institution": "IIT Indore",
+        "source": "scraped"
+    },
+    {
+        "name": "Dr. Bodhisatwa Mazumdar",
+        "designation": "Associate Professor",
+        "profile_url": "http://iiti.ac.in/people/~bodhisatwa/",
+        "institution": "IIT Indore",
+        "source": "scraped"
+    },
+    {
+        "name": "Dr. Puneet Gupta",
+        "designation": "Associate Professor",
+        "profile_url": "http://www.iiti.ac.in/people/~puneet/",
+        "institution": "IIT Indore",
+        "source": "scraped"
+    },
+    {
+        "name": "Dr. Nagendra Kumar",
+        "designation": "Assistant Professor",
+        "profile_url": "https://sites.google.com/view/nagendrak/",
+        "institution": "IIT Indore",
+        "source": "scraped"
+    },
+    {
+        "name": "Dr. Ranveer Singh",
+        "designation": "Associate Professor and Head",
+        "profile_url": "https://ranveeriit.github.io/",
+        "institution": "IIT Indore",
+        "source": "scraped"
+    },
+    {
+        "name": "Dr. Chandresh Kumar Maurya",
+        "designation": "Associate Professor",
+        "profile_url": "https://chandreshiit.github.io/",
+        "institution": "IIT Indore",
+        "source": "scraped"
+    },
+    {
+        "name": "Dr. Ayan Mondal",
+        "designation": "Assistant Professor",
+        "profile_url": "https://www.iiti.ac.in/people/~ayanm/",
+        "institution": "IIT Indore",
+        "source": "scraped"
+    },
+    {
+        "name": "Dr. Aniruddha Singh Kushwaha",
+        "designation": "Assistant Professor",
+        "profile_url": "https://www.iiti.ac.in/people/~aniruddha/",
+        "institution": "IIT Indore",
+        "source": "scraped"
+    },
+    {
+        "name": "Dr. Sidharth Sharma (on lien)",
+        "designation": "Assistant Professor",
+        "profile_url": "http://people.iiti.ac.in/~sidharth/",
+        "institution": "IIT Indore",
+        "source": "scraped"
+    },
+    {
+        "name": "Dr. Soumi Chattopadhyay",
+        "designation": "Assistant Professor",
+        "profile_url": "https://sites.google.com/site/soumi61/home",
+        "institution": "IIT Indore",
+        "source": "scraped"
+    },
+    {
+        "name": "Dr. Subhra Mazumdar",
+        "designation": "Assistant Professor",
+        "profile_url": "https://sites.google.com/site/subhramazumdar1993/home",
+        "institution": "IIT Indore",
+        "source": "scraped"
+    },
+    {
+        "name": "Dr. Sasank Mouli",
+        "designation": "Assistant Professor",
+        "profile_url": "https://sasanks-webpage.webflow.io/",
+        "institution": "IIT Indore",
+        "source": "scraped"
+    },
+    {
+        "name": "Dr. Lawqueen Kanesh",
+        "designation": "Assistant Professor",
+        "profile_url": "https://sites.google.com/view/lawqueenkanesh/home",
+        "institution": "IIT Indore",
+        "source": "scraped"
+    },
+    {
+        "name": "Dr. Debasish Pattanayak",
+        "designation": "Assistant Professor",
+        "profile_url": "https://drdebmath.github.io/",
+        "institution": "IIT Indore",
+        "source": "scraped"
+    }
+]

@@ -1,22 +1,79 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
+import { mentorService } from '../services/mentors.js';
 import '../styles/pages/mentors.css';
 
 const MentorsPage = () => {
+  const [mentors, setMentors] = useState([]);
+  const [searchQuery, setSearchQuery] = useState('');
+  const [institute, setInstitute] = useState('');
+  const [loading, setLoading] = useState(false);
+
+  useEffect(() => {
+    fetchMentors();
+  }, [searchQuery, institute]);
+
+  const fetchMentors = async () => {
+    setLoading(true);
+    try {
+      const response = await mentorService.searchMentors(searchQuery || null, institute);
+      if (response && response.data && response.data.data) {
+        setMentors(response.data.data);
+      } else if (response && response.data) {
+        setMentors(response.data);
+      } else {
+        setMentors([]);
+      }
+    } catch (error) {
+      console.error('Error fetching mentors:', error);
+      // Fallback in case of err
+      setMentors([]);
+    } finally {
+      setLoading(false);
+    }
+  };
+  
+
   return (
     <main className="mentors-page">
       <h1>Find a Mentor</h1>
       <div className="mentor-filters">
-        <input type="text" placeholder="Search mentors..." />
-        <select>
-          <option>All Expertise</option>
-          <option>Web Development</option>
-          <option>Data Science</option>
-          <option>Mobile Development</option>
+        <input
+          type="text"
+          placeholder="Search mentors by name, skills, bio..."
+          value={searchQuery}
+          onChange={(e) => setSearchQuery(e.target.value)}
+        />
+        <select value={institute} onChange={(e) => setInstitute(e.target.value)}>
+          <option value="">All Institutes</option>
+          <option value="IIT Bombay">IIT Bombay</option>
+          <option value="IIT Delhi">IIT Delhi</option>
+          <option value="IIT Gandhinagar">IIT Gandhinagar</option>
+          <option value="IIT Roorkee">IIT Roorkee</option>
         </select>
       </div>
-      <div className="mentor-grid">
-        {/* Mentor cards will be rendered here */}
-      </div>
+
+      {loading ? (
+        <div style={{ marginTop: '2rem', textAlign: 'center' }}>Loading mentors...</div>
+      ) : (
+        <div className="mentor-grid">
+          {mentors.length === 0 ? (
+            <p>No mentors found matching your search.</p>
+          ) : (
+            mentors.map((mentor) => (
+              <div key={mentor._id || mentor.mentor_id} className="mentor-card" style={{ border: '1px solid #ccc', padding: '1rem', borderRadius: '8px', margin: '1rem 0' }}>
+                <h3>{mentor.name}</h3>
+                <p><strong>{mentor.designation || 'Mentor'}</strong> at {mentor.institution || 'Unknown Institute'}</p>
+                <p><strong>Domain:</strong> {mentor.domain || 'General'}</p>
+                {mentor.expertise && mentor.expertise.length > 0 && (
+                  <p><strong>Expertise:</strong> {mentor.expertise.join(', ')}</p>
+                )}
+                {mentor.bio && <p style={{ fontSize: '0.9rem', color: '#555' }}>{mentor.bio.substring(0, 100)}...</p>}
+                {mentor.profileUrl && <a href={mentor.profileUrl} target="_blank" rel="noreferrer">View Profile</a>}
+              </div>
+            ))
+          )}
+        </div>
+      )}
     </main>
   );
 };

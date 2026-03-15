@@ -5,6 +5,15 @@ export const mentorService = {
     return api.get('/mentors', { params: filters });
   },
 
+  searchMentors: async (q = null, institute = null, limit = 20) => {
+    // Falls back to MongoDB if query is completely empty to simulate regular fetch behavior
+    if (!q && !institute) {
+      return api.get('/mentors', { params: { limit } });
+    }
+    // Call OpenSearch-backed routing on the backend
+    return api.get('/search/mentors', { params: { q, institute, limit } });
+  },
+
   getMentorById: async (id) => {
     return api.get(`/mentors/${id}`);
   },

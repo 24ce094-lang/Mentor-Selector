@@ -9,6 +9,7 @@ from datetime import datetime
 
 from src.common.logger import get_logger
 from src.common.database import db
+from src.pipelines.index_to_opensearch import index_to_opensearch
 
 logger = get_logger(__name__)
 
@@ -158,16 +159,19 @@ class MentorPipeline:
                 
                 if result.modified_count > 0:
                     self.stats["updated"] += 1
-                    # Individual update logging removed for cleaner output
+                    # Index to OpenSearch
+                    index_to_opensearch(mentor, str(existing["_id"]))
                     return str(existing["_id"])
                 else:
-                    # No changes detected for existing mentor
+                    # No changes detected for existing mentor, still try index to OpenSearch to be safe
+                    index_to_opensearch(mentor, str(existing["_id"]))
                     return str(existing["_id"])
             else:
                 # Insert new record
                 result = coll.insert_one(mentor)
                 self.stats["inserted"] += 1
-                # Individual insert logging removed for cleaner output
+                # Index to OpenSearch
+                index_to_opensearch(mentor, str(result.inserted_id))
                 return str(result.inserted_id)
         
         except Exception as e:

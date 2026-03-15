@@ -10,23 +10,31 @@ const HomePage = () => {
       <section className="hero">
         <h1>Welcome to MentorPath</h1>
         <p>Discover your career path with guidance from industry experts</p>
-        <button onClick={() => navigate('/careers')} className="btn-primary">
-          Start Exploring
-        </button>
+        <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
+          <button onClick={() => navigate('/mentors')} className="btn-primary">
+            Find Mentors
+          </button>
+          <button onClick={() => navigate('/domains')} className="btn-secondary">
+            Explore Domains
+          </button>
+          <button onClick={() => navigate('/courses')} className="btn-secondary">
+            View Courses
+          </button>
+        </div>
       </section>
-      
+
       <section className="features">
         <div className="feature-card">
-          <h3>Career Discovery</h3>
-          <p>Explore diverse career paths and find your perfect match</p>
-        </div>
-        <div className="feature-card">
-          <h3>Learning Roadmaps</h3>
-          <p>Follow structured learning paths designed by experts</p>
-        </div>
-        <div className="feature-card">
           <h3>Expert Mentors</h3>
-          <p>Get personalized guidance from industry professionals</p>
+          <p>Get personalized guidance from industry professionals from top IITs</p>
+        </div>
+        <div className="feature-card">
+          <h3>Domain Discovery</h3>
+          <p>Explore diverse domains and find your perfect match</p>
+        </div>
+        <div className="feature-card">
+          <h3>Search & Connect</h3>
+          <p>Search mentors by expertise, institution, and connect with them</p>
         </div>
       </section>
     </main>

@@ -1,5 +1,22 @@
 # MentorPath - README
 
+## Quick Start 🚀
+
+1. **Start all services**:
+   ```bash
+   # Windows
+   .\run_all.bat
+   ```
+
+2. **Access the application**:
+   - Frontend: http://localhost:5173
+   - Backend API: http://localhost:5000
+
+3. **Test the app**:
+   - Visit http://localhost:5173
+   - Click "Find Mentors" to browse scraped mentor data
+   - Use search to find mentors by expertise or institution
+
 ## Overview
 
 **MentorPath** is a comprehensive MERN stack application designed to connect students with mentors, provide personalized learning roadmaps, and facilitate career discovery in the tech industry. The platform integrates career guidance, course recommendations, mentorship connections, and certifications tracking.

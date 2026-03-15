@@ -5,21 +5,24 @@ import morgan from 'morgan';
 import { fileURLToPath } from 'url';
 import { dirname } from 'path';
 
+import mentorSearchRoutes from './routes/mentorSearch.routes.js';
+import mentorsRoutes from './routes/mentors.routes.js';
+import domainsRoutes from './routes/domains.routes.js';
+import coursesRoutes from './routes/courses.routes.js';
+import certificationsRoutes from './routes/certifications.routes.js';
+import authRoutes from './routes/auth.routes.js';
+
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 
 const app = express();
 
+// CORS - allow default policy (any origin)
+app.use(cors());
+app.options('*', cors());
+
 // Security Middleware
 app.use(helmet());
-
-// CORS Configuration
-app.use(cors({
-  origin: process.env.CORS_ORIGIN || 'http://localhost:5173',
-  credentials: true,
-  methods: ['GET', 'POST', 'PUT', 'DELETE', 'PATCH', 'OPTIONS'],
-  allowedHeaders: ['Content-Type', 'Authorization']
-}));
 
 // Body Parser Middleware
 app.use(express.json({ limit: process.env.MAX_REQUEST_SIZE || '50mb' }));
@@ -37,10 +40,19 @@ app.get('/health', (req, res) => {
   });
 });
 
-// API Routes (to be implemented)
+// API Routes
 app.get('/api', (req, res) => {
   res.json({ message: 'Welcome to MentorPath API' });
 });
+
+app.use('/api/mentors', mentorsRoutes);
+app.use('/api/domains', domainsRoutes);
+app.use('/api/courses', coursesRoutes);
+app.use('/api/certifications', certificationsRoutes);
+app.use('/api/auth', authRoutes);
+
+// Mentor Search OpenSearch integration
+app.use('/api/search', mentorSearchRoutes);
 
 // 404 Handler
 app.use((req, res) => {

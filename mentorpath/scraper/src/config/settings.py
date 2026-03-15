@@ -95,9 +95,8 @@ class Settings(BaseSettings):
     # API endpoints (can be overridden by environment)
     mentors_base_url: str = "https://www.mentorpath.com/mentors"
     courses_base_url: str = "https://www.mentorpath.com/courses"
-    roadmaps_base_url: str = "https://www.mentorpath.com/roadmaps"
     certifications_base_url: str = "https://www.mentorpath.com/certifications"
-    careers_base_url: str = "https://www.mentorpath.com/careers"
+    domains_base_url: str = "https://www.mentorpath.com/domains"
     
     model_config = ConfigDict(
         env_file=".env",

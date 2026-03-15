@@ -1,11 +1,25 @@
-export const mentorService = {
-  getMentors: async (filters) => {
-    // Implementation
-  },
+import Mentor from '../../models/MentorEnhanced.js';
+import { indexDocument } from '../search/opensearchSync.service.js';
 
-  getMentorById: async (id) => {
-    // Implementation
-  },
+export async function listMentors(query = {}, opts = {}) {
+  return Mentor.find(query).limit(opts.limit || 50).lean();
+}
+
+export async function getMentorById(id) {
+  return Mentor.findById(id).lean();
+}
+
+export async function upsertMentor(data) {
+  const query = data.profile_url ? { profile_url: data.profile_url } : { name: data.name, institution: data.institution };
+  const doc = await Mentor.findOneAndUpdate(query, { $set: data }, { upsert: true, new: true });
+  try { await indexDocument(doc._id, doc); } catch (e) { console.warn('Index error', e); }
+  return doc;
+}
+
+export const mentorService = {
+  getMentors: listMentors,
+  getMentorById: getMentorById,
+  upsertMentor: upsertMentor,
 
   requestMentor: async (userId, mentorId) => {
     // Implementation

@@ -1,9 +1,12 @@
 import React from 'react';
+import { useNavigate } from 'react-router-dom';
 import { useForm } from '../hooks/useForm';
 import { authService } from '../services/auth';
 import '../styles/pages/auth.css';
 
 const SignupPage = () => {
+  const navigate = useNavigate();
+
   const { values, handleChange, handleSubmit, isSubmitting } = useForm(
     { firstName: '', lastName: '', email: '', password: '', confirmPassword: '' },
     async (formData) => {
@@ -13,10 +16,12 @@ const SignupPage = () => {
           return;
         }
         const response = await authService.register(formData);
-        localStorage.setItem('token', response.data.token);
-        window.location.href = '/dashboard';
+        if (response && response.data) {
+          navigate('/login');
+        }
       } catch (error) {
         console.error('Signup failed:', error);
+        alert(error.response?.data?.message || 'Signup failed');
       }
     }
   );

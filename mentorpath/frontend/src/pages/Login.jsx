@@ -1,18 +1,24 @@
 import React from 'react';
+import { useNavigate } from 'react-router-dom';
 import { useForm } from '../hooks/useForm';
 import { authService } from '../services/auth';
 import '../styles/pages/auth.css';
 
 const LoginPage = () => {
+  const navigate = useNavigate();
+
   const { values, handleChange, handleSubmit, isSubmitting } = useForm(
     { email: '', password: '' },
     async (formData) => {
       try {
         const response = await authService.login(formData.email, formData.password);
-        localStorage.setItem('token', response.data.token);
-        window.location.href = '/dashboard';
+        if (response && response.data && response.data.token) {
+          localStorage.setItem('token', response.data.token);
+          navigate('/');
+        }
       } catch (error) {
         console.error('Login failed:', error);
+        alert(error.response?.data?.message || 'Login failed');
       }
     }
   );

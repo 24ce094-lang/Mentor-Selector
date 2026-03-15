@@ -11,9 +11,8 @@ from src.common.logger import get_logger
 from src.config.settings import settings
 from src.mentors import MentorPathScraper
 from src.courses import CoursePathScraper
-from src.roadmaps import RoadmapPathScraper
 from src.certifications import CertificationPathScraper
-from src.careers import CareerPathScraper
+from src.domains import DomainPathScraper
 from src.common.database import db
 
 logger = get_logger(__name__)
@@ -27,9 +26,8 @@ class ScraperOrchestrator:
         self.results = {
             "mentors": [],
             "courses": [],
-            "roadmaps": [],
             "certifications": [],
-            "careers": [],
+            "domains": [],
         }
         self.stats = {
             "start_time": None,
@@ -55,9 +53,8 @@ class ScraperOrchestrator:
             # Execute scrapers
             self._scrape_mentors()
             self._scrape_courses()
-            self._scrape_roadmaps()
             self._scrape_certifications()
-            self._scrape_careers()
+            self._scrape_domains()
             
             # Save to database
             self._save_results_to_database()
@@ -101,20 +98,7 @@ class ScraperOrchestrator:
             logger.error(f"✗ Error scraping courses: {e}")
             self.stats["errors"] += 1
     
-    def _scrape_roadmaps(self):
-        """Scrape roadmap data."""
-        logger.info("Phase 3: Scraping Roadmaps")
-        try:
-            scraper = RoadmapPathScraper()
-            roadmaps = scraper.scrape()
-            self.results["roadmaps"] = roadmaps
-            self.stats["total_items"] += len(roadmaps)
-            scraper.close()
-            logger.info(f"✓ Roadmaps scraped: {len(roadmaps)}")
-        except Exception as e:
-            logger.error(f"✗ Error scraping roadmaps: {e}")
-            self.stats["errors"] += 1
-    
+
     def _scrape_certifications(self):
         """Scrape certification data."""
         logger.info("Phase 4: Scraping Certifications")
@@ -129,18 +113,18 @@ class ScraperOrchestrator:
             logger.error(f"✗ Error scraping certifications: {e}")
             self.stats["errors"] += 1
     
-    def _scrape_careers(self):
-        """Scrape career data."""
-        logger.info("Phase 5: Scraping Careers")
+    def _scrape_domains(self):
+        """Scrape domain data."""
+        logger.info("Phase 5: Scraping Domains")
         try:
-            scraper = CareerPathScraper()
-            careers = scraper.scrape()
-            self.results["careers"] = careers
-            self.stats["total_items"] += len(careers)
+            scraper = DomainPathScraper()
+            domains = scraper.scrape()
+            self.results["domains"] = domains
+            self.stats["total_items"] += len(domains)
             scraper.close()
-            logger.info(f"✓ Careers scraped: {len(careers)}")
+            logger.info(f"✓ Domains scraped: {len(domains)}")
         except Exception as e:
-            logger.error(f"✗ Error scraping careers: {e}")
+            logger.error(f"✗ Error scraping domains: {e}")
             self.stats["errors"] += 1
     
     def _save_results_to_database(self):
