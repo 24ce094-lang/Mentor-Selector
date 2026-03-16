@@ -52,6 +52,12 @@ def scrape_iit_indore_cse():
 
     print("Saved to iit_indore_cse_faculty.json")
     driver.quit()
+    return faculty_data
+
+
+def run():
+    """Run the IIT Indore CSE scraper."""
+    return scrape_iit_indore_cse()
 
 
 if __name__ == "__main__":

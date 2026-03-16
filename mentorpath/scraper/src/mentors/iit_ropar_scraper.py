@@ -64,5 +64,10 @@ def scrape_iit_ropar():
     return faculty_data
 
 
+def run():
+    """Run the IIT Ropar scraper."""
+    return scrape_iit_ropar()
+
+
 if __name__ == "__main__":
     scrape_iit_ropar()

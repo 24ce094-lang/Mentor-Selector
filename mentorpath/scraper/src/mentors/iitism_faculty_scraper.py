@@ -66,6 +66,11 @@ def scrape_iitism():
         return faculty_list
 
 
+def run():
+    """Run the IIT ISM Dhanbad scraper."""
+    return scrape_iitism()
+
+
 if __name__ == "__main__":
     print("Scraping IIT ISM Faculty...")
     data = scrape_iitism()

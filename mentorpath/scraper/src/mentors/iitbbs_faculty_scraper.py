@@ -50,6 +50,11 @@ def scrape_iitbbs():
         return faculty_list
 
 
+def run():
+    """Run the IIT Bhubaneswar scraper."""
+    return scrape_iitbbs()
+
+
 if __name__ == "__main__":
     print("Scraping IIT Bhubaneswar Faculty...")
     data = scrape_iitbbs()

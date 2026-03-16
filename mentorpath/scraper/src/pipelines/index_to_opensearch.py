@@ -17,7 +17,7 @@ try:
 except ImportError:
     HAS_OPENSEARCH = False
 
-from src.common.logger import get_logger
+from src.common.logger import get_logger    
 
 logger = get_logger(__name__)
 

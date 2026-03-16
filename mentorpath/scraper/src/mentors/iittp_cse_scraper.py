@@ -56,6 +56,11 @@ def scrape_iittp_cse():
         return faculty_list
 
 
+def run():
+    """Run the IIT Tirupati CSE scraper."""
+    return scrape_iittp_cse()
+
+
 if __name__ == "__main__":
     print("Scraping IIT Tirupati CSE Faculty...")
     data = scrape_iittp_cse()

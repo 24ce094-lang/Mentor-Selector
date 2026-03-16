@@ -11,6 +11,14 @@ from src.common.logger import get_logger
 from src.mentors.iitb_scraper import run as run_iitb_scraper
 from src.mentors.iitr_scraper import run as run_iitr_scraper
 from src.mentors.iitgn_scraper import run as run_iitgn_scraper
+from src.mentors.iit_bombay_scraper import run as run_iit_bombay_scraper
+from src.mentors.iit_indore_cse_scraper import run as run_iit_indore_scraper
+from src.mentors.iit_kanpur_scraper import run as run_iit_kanpur_scraper
+from src.mentors.iit_jammu_faculty_scraper import run as run_iit_jammu_scraper
+from src.mentors.iit_ropar_scraper import run as run_iit_ropar_scraper
+from src.mentors.iitbbs_faculty_scraper import run as run_iitbbs_scraper
+from src.mentors.iitism_faculty_scraper import run as run_iitism_scraper
+from src.mentors.iittp_cse_scraper import run as run_iittp_scraper
 
 logger = get_logger(__name__)
 
@@ -34,6 +42,46 @@ class MentorCollector:
             {
                 "name": "IIT Gandhinagar",
                 "scraper": run_iitgn_scraper,
+                "enabled": True
+            },
+            {
+                "name": "IIT Bombay All",
+                "scraper": run_iit_bombay_scraper,
+                "enabled": True
+            },
+            {
+                "name": "IIT Indore CSE",
+                "scraper": run_iit_indore_scraper,
+                "enabled": True
+            },
+            {
+                "name": "IIT Kanpur",
+                "scraper": run_iit_kanpur_scraper,
+                "enabled": True
+            },
+            {
+                "name": "IIT Jammu",
+                "scraper": run_iit_jammu_scraper,
+                "enabled": True
+            },
+            {
+                "name": "IIT Ropar",
+                "scraper": run_iit_ropar_scraper,
+                "enabled": True
+            },
+            {
+                "name": "IIT Bhubaneswar",
+                "scraper": run_iitbbs_scraper,
+                "enabled": True
+            },
+            {
+                "name": "IIT ISM Dhanbad",
+                "scraper": run_iitism_scraper,
+                "enabled": True
+            },
+            {
+                "name": "IIT Tirupati CSE",
+                "scraper": run_iittp_scraper,
                 "enabled": True
             },
             # Add more institution scrapers here

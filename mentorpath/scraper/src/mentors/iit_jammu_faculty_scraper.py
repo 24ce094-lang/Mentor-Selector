@@ -56,6 +56,12 @@ def scrape_iit_jammu():
 
     print("Saved to iit_jammu_faculty.json")
     driver.quit()
+    return faculty_data
+
+
+def run():
+    """Run the IIT Jammu scraper."""
+    return scrape_iit_jammu()
 
 
 if __name__ == "__main__":

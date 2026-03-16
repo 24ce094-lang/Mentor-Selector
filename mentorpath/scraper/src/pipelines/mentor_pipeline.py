@@ -110,9 +110,8 @@ class MentorPipeline:
             # Check by email or name + institution combination
             query = {}
             
-            # Use institution-specific collection to avoid cross-institution duplicates
-            collection_name = mentor.get("institution", "mentors").lower().replace(" ", "_")
-            coll = getattr(db, collection_name)
+            # Use mentors collection
+            coll = getattr(db, "mentors")
 
             if mentor.get("email"):
                 existing = coll.find_one({"email": mentor["email"]})
@@ -141,11 +140,8 @@ class MentorPipeline:
         """
         try:
             # Determine collection for this institution
-            collection_name = mentor.get("institution", "mentors").lower().replace(" ", "_")
+            collection_name = 'mentors'  # Use single collection
             coll = getattr(db, collection_name)
-            if coll is None:
-                # Fallback to generic mentors collection
-                coll = getattr(db, "mentors")
 
             existing = self.check_duplicate(mentor)
 

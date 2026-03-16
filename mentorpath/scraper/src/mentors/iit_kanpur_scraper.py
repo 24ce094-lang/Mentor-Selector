@@ -3,7 +3,7 @@ from bs4 import BeautifulSoup
 import json
 from urllib.parse import urljoin
 
-URL = "https://www.iitk.ac.in/people"
+URL = "https://www.iitk.ac.in/cse/people/faculty"
 BASE_URL = "https://www.iitk.ac.in"
 
 headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
@@ -61,6 +61,11 @@ def scrape_iit_kanpur():
         json.dump(faculty, f, indent=2, ensure_ascii=False)
 
     return faculty
+
+
+def run():
+    """Run the IIT Kanpur scraper."""
+    return scrape_iit_kanpur()
 
 
 if __name__ == "__main__":
