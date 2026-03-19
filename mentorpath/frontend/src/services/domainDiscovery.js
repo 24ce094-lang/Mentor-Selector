@@ -9,6 +9,10 @@ export const domainDiscoveryService = {
     return api.get(`/domains/${id}`);
   },
 
+  getDomainByName: async (name) => {
+    return api.get(`/domains/${name}`);
+  },
+
   searchDomains: async (query) => {
     return api.get('/domains/search', { params: { q: query } });
   },

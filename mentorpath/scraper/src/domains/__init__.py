@@ -1,4 +1,4 @@
-"""Career module."""
-from .scraper import CareerPathScraper
+from .scraper import domainPathScraper
 
-__all__ = ["CareerPathScraper"]
+__all__ = ["domainPathScraper"]
+

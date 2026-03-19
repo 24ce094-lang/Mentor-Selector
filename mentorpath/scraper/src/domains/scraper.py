@@ -2,14 +2,16 @@
 from typing import List, Dict, Any
 from bs4 import BeautifulSoup
 
-from src.common.base_scraper import domainScraper
+from src.common.base_scraper import BaseScraper
+
 from src.common.logger import get_logger
 from src.config.settings import settings
 
 logger = get_logger(__name__)
 
 
-class domainPathScraper(domainScraper):
+class domainPathScraper(BaseScraper):
+
     """Specialized scraper for MentorPath domains."""
     
     def __init__(self):
@@ -85,12 +87,14 @@ class domainPathScraper(domainScraper):
         return {k: v for k, v in domain.items() if v}
 
 
-class domainPathScraper:
+class DomainIndustryHelper:
+
     """Helper for scraping domains by industry."""
     
     def __init__(self):
         """Initialize domain scraper."""
         self.scraper = domainPathScraper()
+
     
     def scrape_by_industry(self, industry: str) -> List[Dict[str, Any]]:
         """

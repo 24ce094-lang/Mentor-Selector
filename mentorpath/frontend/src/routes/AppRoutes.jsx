@@ -10,6 +10,7 @@ import Search from '../pages/Search';
 import Profile from '../pages/Profile';
 import Login from '../pages/Login';
 import Signup from '../pages/Signup';
+import DomainDetails from '../pages/DomainDetails';
 
 const AppRoutes = () => {
   return (
@@ -20,6 +21,7 @@ const AppRoutes = () => {
         <Route path="/signup" element={<Signup />} />
         <Route path="/dashboard" element={<Dashboard />} />
         <Route path="/domains" element={<DomainDiscovery />} />
+        <Route path="/domains/:name" element={<DomainDetails />} />
         <Route path="/courses" element={<Courses />} />
         <Route path="/mentors" element={<Mentors />} />
         <Route path="/certifications" element={<Certifications />} />

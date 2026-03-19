@@ -5,6 +5,7 @@ const router = express.Router();
 
 router.get('/', domainController.getAllDomains);
 router.get('/search', domainController.searchDomains);
-router.get('/:domain', domainController.getDomainById);
+router.get('/:name', domainController.getDomainByName);
 
 export default router;
+
