@@ -1,53 +1,58 @@
-from playwright.sync_api import sync_playwright
+import requests
+from bs4 import BeautifulSoup
 import json
-import time
 
 URL = "https://www.iitbbs.ac.in/index.php/faculty-members/"
 
+headers = {"User-Agent": "Mozilla/5.0"}
+
 def scrape_iitbbs():
-    with sync_playwright() as p:
-        print("Launching browser...")
-        browser = p.chromium.launch(headless=False)
-        page = browser.new_page()
+    print("Scraping IIT Bhubaneswar Faculty...")
 
-        print("Opening page...")
-        page.goto(URL, timeout=60000)
-        page.wait_for_load_state("networkidle")
+    faculty = []
 
-        time.sleep(5)
-        print("Page title:", page.title())
+    try:
+        resp = requests.get(URL, headers=headers, timeout=30)
+        resp.raise_for_status()
+        soup = BeautifulSoup(resp.text, "html.parser")
 
-        faculty_list = []
-        rows = page.query_selector_all("table#table1223 tbody tr")
-        print(f"Found {len(rows)} faculty rows")
+        rows = soup.select("table tbody tr")
+
+        print(f"Found {len(rows)} rows")
 
         for row in rows:
-            cells = row.query_selector_all("td")
-            if len(cells) >= 6:
-                name = cells[0].inner_text().strip()
-                position = cells[1].inner_text().strip()
-                school = cells[2].inner_text().strip()
-                contact = cells[3].inner_text().strip()
-                email = cells[4].inner_text().strip()
-                profile_link_el = cells[5].query_selector("a")
-                profile_link = profile_link_el.get_attribute("href") if profile_link_el else ""
+            cols = row.find_all("td")
 
-                faculty_list.append({
-                    "institution": "IIT Bhubaneswar",
-                    "name": name,
-                    "bio": "",
-                    "designation": position,
-                    "domain": school,
-                    "email": email,
-                    "experience": "",
-                    "expertise": [],
-                    "image": "",
-                    "profileUrl": profile_link,
-                    "source": "scraped"
-                })
+            if len(cols) < 5:
+                continue
 
-        browser.close()
-        return faculty_list
+            name = cols[0].get_text(strip=True)
+            designation = cols[1].get_text(strip=True)
+            domain = cols[2].get_text(strip=True)
+            email = cols[4].get_text(strip=True)
+
+            link = row.find("a")
+            profile_url = link["href"] if link else ""
+
+            faculty.append({
+                "institution": "IIT Bhubaneswar",
+                "name": name,
+                "designation": designation,
+                "domain": domain,
+                "expertise": [],
+                "email": email,
+                "image": "",
+                "profile_url": profile_url,
+                "source": "scraped"
+            })
+
+    except Exception as e:
+        print("Error:", e)
+
+    with open("iitbbs_faculty.json", "w", encoding="utf-8") as f:
+        json.dump(faculty, f, indent=2, ensure_ascii=False)
+
+    return faculty
 
 
 def run():
@@ -56,9 +61,4 @@ def run():
 
 
 if __name__ == "__main__":
-    print("Scraping IIT Bhubaneswar Faculty...")
-    data = scrape_iitbbs()
-    print(f"Extracted {len(data)} faculty members")
-    with open("iitbbs_faculty.json", "w", encoding="utf-8") as f:
-        json.dump(data, f, indent=4, ensure_ascii=False)
-    print("Saved to iitbbs_faculty.json")
+    scrape_iitbbs()

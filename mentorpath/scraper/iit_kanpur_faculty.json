@@ -1,1064 +1,667 @@
 [
   {
     "institution": "IIT Kanpur",
-    "name": "English",
-    "designation": "",
+    "name": "Abhranil Chatterjee",
+    "username": "(abhranil)",
+    "designation": "Assistant Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "+91 (512) 259/679-2592",
+      "Complexity Theory and Designing algorithms with algebraic techniques"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/",
+    "image": "https://www.cse.iitk.ac.in/profileimages/abhranil.jpg",
+    "profile_url": "https://cabhranil.bitbucket.io/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "हिन्दी",
-    "designation": "",
+    "name": "Adithya Vadapalli",
+    "username": "(avadapalli)",
+    "designation": "Assistant Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "Rajiv and Ritu Batra New Faculty Fellow",
+      "+91 (512) 259/679-2422",
+      "KD-317",
+      "Applied Cryptography, Private Information Retrieval, Secure Multiparty Computation, Zero-Knowledge Proofs and Oblivious RAMs"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/hindi",
+    "image": "https://www.cse.iitk.ac.in/profileimages/avadapalli.jpg",
+    "profile_url": "https://avadapal.github.io/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Home",
-    "designation": "",
+    "name": "Amey Karkare",
+    "username": "(karkare)",
+    "designation": "Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "Poonam & Prabhu Goel Chair Professor",
+      "+91 (512) 259/679-7520",
+      "RM-401",
+      "Compilers, Program Analysis & Code Optimization, Functional Programming, Programming Languages and Education"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/",
+    "image": "https://www.cse.iitk.ac.in/profileimages/karkare.jpg",
+    "profile_url": "https://www.cse.iitk.ac.in/users/karkare/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Institute Overview",
-    "designation": "",
+    "name": "Amitangshu Pal",
+    "username": "(amitangshu)",
+    "designation": "Assistant Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "+91 (512) 259/679-2236",
+      "KD-203",
+      "Wireless and Sensor Networks, Sensing and Communication for Internet of Things (IoTs) and Building IoT Solutions for Smart Cities"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/institute-overview",
+    "image": "https://www.cse.iitk.ac.in/profileimages/amitangshu.jpg",
+    "profile_url": "https://www.cse.iitk.ac.in/users/amitangshu/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Education at IITK",
-    "designation": "",
+    "name": "Angshuman Karmakar",
+    "username": "(angshuman)",
+    "designation": "Assistant Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "+91 (512) 259/679-2358",
+      "RM-406",
+      "Post Quantum Cryptography, Side-Channel attacks and Computation on encrypted data and Cryptology"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/education-at-iitk",
+    "image": "https://www.cse.iitk.ac.in/profileimages/angshuman.jpg",
+    "profile_url": "https://www.cse.iitk.ac.in/users/angshuman/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Academics",
-    "designation": "",
+    "name": "Anil Seth",
+    "username": "(seth)",
+    "designation": "Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "+91 (512) 259/679-7231",
+      "KD-204",
+      "Logic, Theoretical Computer Science"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/academics-at-iit-kanpur",
+    "image": "https://www.cse.iitk.ac.in/profileimages/seth.jpg",
+    "profile_url": "https://www.cse.iitk.ac.in/users/seth/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Academic Affairs",
-    "designation": "",
+    "name": "Anshu Yadav",
+    "username": "(anshuy)",
+    "designation": "Assistant Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "+91 (512) 259/679-2636",
+      "KD-225",
+      "Theoretical Cryptography and Post Quantum Cryptography"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/doaa/",
+    "image": "https://www.cse.iitk.ac.in/profileimages/anshuy.jpg",
+    "profile_url": "https://yadav-anshu.github.io/index.html",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Departments",
-    "designation": "",
+    "name": "Arnab Bhattacharya",
+    "username": "(arnabb)",
+    "designation": "Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "+91 (512) 259/679-7650",
+      "RM-409",
+      "Databases, Data Mining, Information Retrieval, Natural Language Processing and Artificial Intelligence"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/department",
+    "image": "https://www.cse.iitk.ac.in/profileimages/arnabb.jpg",
+    "profile_url": "https://www.cse.iitk.ac.in/users/arnabb/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Academic Calendar",
-    "designation": "",
+    "name": "Ashutosh Modi",
+    "username": "(ashutoshm)",
+    "designation": "Associate Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "+91 (512) 259/679-2131",
+      "RM-503",
+      "Natural Language Processing, Machine Learning and Affective Computing"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/doaa/academic-calendar",
+    "image": "https://www.cse.iitk.ac.in/profileimages/ashutoshm.jpg",
+    "profile_url": "https://www.cse.iitk.ac.in/users/ashutoshm/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Research",
-    "designation": "",
+    "name": "Debadatta Mishra",
+    "username": "(deba)",
+    "designation": "Associate Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "+91 (512) 259/679-2004",
+      "KD-212",
+      "Operating Systems, Virtualization and Cloud Computing and Computer Networks"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/research",
+    "image": "https://www.cse.iitk.ac.in/profileimages/deba.jpg",
+    "profile_url": "https://www.cse.iitk.ac.in/users/deba/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Featured Research",
-    "designation": "",
+    "name": "Debapriya Basu Roy",
+    "username": "(dbroy)",
+    "designation": "Assistant Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "+91 (512) 259/679-2250",
+      "KD-319",
+      "Hardware Security, VLSI for Cryptography and Post Quantum Cryptography"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/list-of-research-highlights",
+    "image": "https://www.cse.iitk.ac.in/profileimages/dbroy.jpg",
+    "profile_url": "https://www.cse.iitk.ac.in/users/dbroy/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "R&D Newsletter",
-    "designation": "",
+    "name": "Gunjan Kumar",
+    "username": "(gunjan)",
+    "designation": "Assistant Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "+91 (512) 259/679-2526",
+      "KD-201",
+      "Sublinear Algorithms, Approximation Algorithms, Statistical Learning Theory and Information Theory"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/dord/publication/publication-r-d-newsletter",
+    "image": "https://www.cse.iitk.ac.in/profileimages/gunjan.jpg",
+    "profile_url": "https://sites.google.com/view/gunjankumar",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Centres and Facilities",
-    "designation": "",
+    "name": "Hamim Zafar",
+    "username": "(hamim)",
+    "designation": "Associate Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "+91 (512) 259/679-2054",
+      "RM-513",
+      "Computational Biology, Machine Learning and Bioinformatics"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/centres-and-facilities",
+    "image": "https://www.cse.iitk.ac.in/profileimages/hamim.jpg",
+    "profile_url": "https://sites.google.com/view/cosmiclab-iitk/home",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Incubation",
-    "designation": "",
+    "name": "Indranil Saha",
+    "username": "(isaha)",
+    "designation": "Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "Soma and Manas Mandal Chair",
+      "+91 (512) 259/679-6343",
+      "RM-408",
+      "Application of formal methods to embedded and cyberphysical systems and Robotics"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://siicincubator.com/",
+    "image": "https://www.cse.iitk.ac.in/profileimages/isaha.jpg",
+    "profile_url": "https://www.cse.iitk.ac.in/users/isaha/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "SIIC",
-    "designation": "",
+    "name": "Mainak Chaudhuri",
+    "username": "(mainakc)",
+    "designation": "Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "+91 (512) 259/679-7890",
+      "KD-211",
+      "Computer Hardware and Architecture"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://siicincubator.com/",
+    "image": "https://www.cse.iitk.ac.in/profileimages/mainakc.jpg",
+    "profile_url": "https://www.cse.iitk.ac.in/users/mainakc/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "IPR",
-    "designation": "",
+    "name": "Manindra Agrawal",
+    "username": "(manindra)",
+    "designation": "Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "+91 (512) 259/679-7338",
+      "C3iIstFloor-4",
+      "Computational Complexity Theory, Security, Theoretical Computer Science and Algorithms"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/ipr/",
+    "image": "https://www.cse.iitk.ac.in/profileimages/manindra.jpg",
+    "profile_url": "https://www.cse.iitk.ac.in/users/manindra/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "People",
-    "designation": "",
+    "name": "Nisheeth Srivastava",
+    "username": "(nsrivast)",
+    "designation": "Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "Class of 1973 Young Faculty Fellow",
+      "+91 (512) 259/679-7916",
+      "KD-303",
+      "Human Factors in Computing, Computational Cognitive Science and Computational Social Science"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/iitk-faculty",
+    "image": "https://www.cse.iitk.ac.in/profileimages/nsrivast.jpg",
+    "profile_url": "https://www.cse.iitk.ac.in/users/nsrivast/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Faculty",
-    "designation": "",
+    "name": "Nitin Saxena",
+    "username": "(nitin)",
+    "designation": "Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "N Rama Rao Chair Professor",
+      "+91 (512) 259/679-7588",
+      "RM-201",
+      "Computational Complexity Theory, Algebra, Algebraic Geometry, Theoretical Computer Science and Algorithms"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/iitk-faculty",
+    "image": "https://www.cse.iitk.ac.in/profileimages/nitin.jpg",
+    "profile_url": "https://www.cse.iitk.ac.in/users/nitin/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Staff",
-    "designation": "",
+    "name": "Piyush Rai",
+    "username": "(piyush)",
+    "designation": "Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "Satya and Rao Remala Foundation Chair",
+      "+91 (512) 259/679-6894",
+      "RM-502",
+      "Machine Learning and Bayesian Statistics"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/staff",
+    "image": "https://www.cse.iitk.ac.in/profileimages/piyush.jpg",
+    "profile_url": "https://www.cse.iitk.ac.in/users/piyush/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Students",
-    "designation": "",
+    "name": "Preeti Malakar",
+    "username": "(pmalakar)",
+    "designation": "Assistant Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "+91 (512) 259/679-2024",
+      "KD-221",
+      "High Performance Computing, Scalable Parallel Communication and Workflow Optimization"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/students",
+    "image": "https://www.cse.iitk.ac.in/profileimages/pmalakar.jpg",
+    "profile_url": "https://www.cse.iitk.ac.in/users/pmalakar/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Faculty Recruitment",
-    "designation": "",
+    "name": "Pritam Choudhury",
+    "username": "(pritam)",
+    "designation": "Assistant Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "+91 (512) 259/679-2152",
+      "KD-318",
+      "Programming Languages, Type Theory, Static Analyses, Language-Based Security, Formal Verification, Logic and Formal Methods in Indian Knowledge Traditions"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/faculty-recruitment",
+    "image": "https://www.cse.iitk.ac.in/profileimages/pritam.jpg",
+    "profile_url": "https://www.cse.iitk.ac.in/users/pritam/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Staff Recruitment",
-    "designation": "",
+    "name": "Priyanka Bagade",
+    "username": "(pbagade)",
+    "designation": "Assistant Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "+91 (512) 259/679-2206",
+      "KD-306",
+      "Internet of things, Sensors, Mobile Computing and Deep Learning"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/staff-vacancies",
+    "image": "https://www.cse.iitk.ac.in/profileimages/pbagade.jpg",
+    "profile_url": "https://www.cse.iitk.ac.in/users/pbagade/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Post Doctoral Fellowship",
-    "designation": "",
+    "name": "Purushottam Kar",
+    "username": "(purushot)",
+    "designation": "Associate Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      ""
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/dofa/institute-postdoctoral-fellowship",
+    "image": "https://www.cse.iitk.ac.in/profileimages/purushot.jpg",
+    "profile_url": "https://www.cse.iitk.ac.in/users/purushot/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Administration",
-    "designation": "",
+    "name": "Raghunath Tewari",
+    "username": "(rtewari)",
+    "designation": "Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "+91 (512) 259/679-7174",
+      "RM-514",
+      "Computational Complexity Theory, Graph Theory, Theoretical Computer Science and Computational Geometry"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/board-of-governers",
+    "image": "https://www.cse.iitk.ac.in/profileimages/rtewari.jpg",
+    "profile_url": "https://www.cse.iitk.ac.in/users/rtewari/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "BOG",
-    "designation": "",
+    "name": "Rajat Mittal",
+    "username": "(rmittal)",
+    "designation": "Associate Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "+91 (512) 259/679-6210",
+      "RM-202",
+      "Computational Complexity and Quantum Computing and Semidefinite Programming"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/board-of-governers",
+    "image": "https://www.cse.iitk.ac.in/profileimages/rmittal.jpg",
+    "profile_url": "https://www.cse.iitk.ac.in/users/rmittal/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Directorate",
-    "designation": "",
+    "name": "Rajat Moona",
+    "username": "(moona)",
+    "designation": "Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "KD-320",
+      "[On Deputation: Director, IIT Gandhinagar]",
+      "Computer Hardware and Architecture, VLSI Design, , Embedded Computing, VLSI Testing and Operating Systems"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/directorate",
+    "image": "https://www.cse.iitk.ac.in/profileimages/moona.jpg",
+    "profile_url": "https://www.cse.iitk.ac.in/users/moona/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Key Administrators",
-    "designation": "",
+    "name": "Sanjeev Saxena",
+    "username": "(ssax)",
+    "designation": "Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "+91 (512) 259/679-7611",
+      "KD-226",
+      "Parallel Processing, VLSI, Data Structures, Algorithms, Heuristics, Graph Theory and Computational Geometry"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/key-administrators",
+    "image": "https://www.cse.iitk.ac.in/profileimages/ssax.jpg",
+    "profile_url": "https://www.cse.iitk.ac.in/users/ssax/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Deans",
-    "designation": "",
+    "name": "Satyadev Nandakumar",
+    "username": "(satyadev)",
+    "designation": "Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "+91 (512) 259/679-7619",
+      "KD-312",
+      "Theoretical Computer Science, Algorithmic Information Theory and Computible Analysis"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/deans",
+    "image": "https://www.cse.iitk.ac.in/profileimages/satyadev.jpg",
+    "profile_url": "https://www.cse.iitk.ac.in/users/satyadev/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Services",
-    "designation": "",
+    "name": "Sayak Ray Chowdhury",
+    "username": "(sayakrc)",
+    "designation": "Assistant Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "+91 (512) 259/679-2575",
+      "Reinforcement Learning, Multi-armed bandits, Differential Privacy and Language Model Alignment"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/emergency-services",
+    "image": "https://www.cse.iitk.ac.in/profileimages/sayakrc.jpg",
+    "profile_url": "https://sites.google.com/view/sayakraychowdhury/home",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Emergency Services",
-    "designation": "",
+    "name": "Soumya Dutta",
+    "username": "(soumyad)",
+    "designation": "Assistant Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "+91 (512) 259/679-2348",
+      "KD-224",
+      "Machine Learning, Visual Computing, Data Science, Data Visualization, Big Data, Explainable and Interpretable AI"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/emergency-services",
+    "image": "https://www.cse.iitk.ac.in/profileimages/soumyad.jpg",
+    "profile_url": "https://soumyadutta-cse.github.io/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Campus Services",
-    "designation": "",
+    "name": "Sruti Srinivasa Ragavan",
+    "username": "(srutis)",
+    "designation": "Assistant Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "+91 (512) 259/679-2231",
+      "KD-220",
+      "Human-Computer Interaction, Software Engineering, End-user Programming, Education and Societal and Humanistic Aspects of Computation"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/campus-services",
+    "image": "https://www.cse.iitk.ac.in/profileimages/srutis.jpg",
+    "profile_url": "https://www.cse.iitk.ac.in/users/srutis/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Counselling Services",
-    "designation": "",
+    "name": "Subhajit Roy",
+    "username": "(subhajit)",
+    "designation": "Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "Jainendra Navlakha (1974) Chair",
+      "+91 (512) 259/679-7585",
+      "RM-402",
+      "Formal Methods, Artificial Intelligence, Software Engineering, Programming Languages, Machine Learning and Quantum Computing and Semidefinite Programming"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/counsel/",
+    "image": "https://www.cse.iitk.ac.in/profileimages/subhajit.jpg",
+    "profile_url": "https://www.cse.iitk.ac.in/users/subhajit/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Specially Abled Empowerment",
-    "designation": "",
+    "name": "Sumit Ganguly",
+    "username": "(sganguly)",
+    "designation": "Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "+91 (512) 259/679-7597",
+      "KD-313",
+      "Databases, Data Streaming and Algorithms"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/pwd/",
+    "image": "https://www.cse.iitk.ac.in/profileimages/sganguly.jpg",
+    "profile_url": "https://www.cse.iitk.ac.in/users/sganguly/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "SC/ST/OBC Cell",
-    "designation": "",
+    "name": "Sunil Simon",
+    "username": "(simon)",
+    "designation": "Associate Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "+91 (512) 259/679-6212",
+      "RM-405",
+      "Game Theory, Distributed Systems and Temporal Logics and Verification"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/complains-of-caste-discrimination",
+    "image": "https://www.cse.iitk.ac.in/profileimages/simon.jpg",
+    "profile_url": "https://www.cse.iitk.ac.in/users/simon/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Gender Cell",
-    "designation": "",
+    "name": "Surender Baswana",
+    "username": "(sbaswana)",
+    "designation": "Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "Tapas Mishra Memorial Chair Professor",
+      "+91 (512) 259/679-6074",
+      "KD-307",
+      "Graph Algorithms, Dynamic Algorithms and Randomized Algorithms and Algorithms"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://website-33w.pages.dev/",
+    "image": "https://www.cse.iitk.ac.in/profileimages/sbaswana.jpg",
+    "profile_url": "https://www.cse.iitk.ac.in/users/sbaswana/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Health Services",
-    "designation": "",
+    "name": "Sutanu Gayen",
+    "username": "(sutanu)",
+    "designation": "Assistant Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "+91 (512) 259/679-2276",
+      "KD-207",
+      "Foundations of Machine Learning and Probabilistic Algorithms"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/hc/",
+    "image": "https://www.cse.iitk.ac.in/profileimages/sutanu.jpg",
+    "profile_url": "https://www.cse.iitk.ac.in/users/sutanu/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Digital Services",
-    "designation": "",
+    "name": "Swarnendu Biswas",
+    "username": "(swarnendu)",
+    "designation": "Assistant Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "+91 (512) 259/679-2055",
+      "KD-302",
+      "Programming Languages, Compilers, Program Analysis, Software systems and High Performance Computing"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/ddia/",
+    "image": "https://www.cse.iitk.ac.in/profileimages/swarnendu.jpg",
+    "profile_url": "https://www.cse.iitk.ac.in/users/swarnendu/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Animal Welfare",
-    "designation": "",
+    "name": "Urbi Chatterjee",
+    "username": "(urbic)",
+    "designation": "Assistant Professor",
+    "domain": "Computer Science",
+    "expertise": [
+      "+91 (512) 259/679-2211",
+      "KD-219",
+      "Hardware Security, Physically Unclonable Functions, Secure Authentication Protocols Design and Internet of Things Security"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/animalwelfare/",
+    "image": "https://www.cse.iitk.ac.in/profileimages/urbic.jpg",
+    "profile_url": "https://www.cse.iitk.ac.in/users/urbic/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Office Automation",
-    "designation": "",
+    "name": "M A K P Singh",
+    "username": "(makpsingh)",
+    "designation": "Visiting Faculty",
+    "domain": "Computer Science",
+    "expertise": [
+      ""
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://oa.iitk.ac.in/Oa",
+    "image": "https://www.cse.iitk.ac.in/profileimages/default.png",
+    "profile_url": "https://www.cse.iitk.ac.in/users/makpsingh/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Pingala",
-    "designation": "",
+    "name": "Nisheeth K Vishnoi",
+    "username": "(nisheethkv)",
+    "designation": "Visiting Faculty",
+    "domain": "Computer Science",
+    "expertise": [
+      "+91 (512) 259/679-7614",
+      "Theoretical Computer Science, Optimization, Machine Learning, Natural Algorithms and Societal and Humanistic Aspects of Computation"
+    ],
     "email": "",
-    "image": "",
-    "profile_url": "https://pingala.iitk.ac.in/IITK-0/login",
+    "image": "https://www.cse.iitk.ac.in/profileimages/nisheethkv.jpg",
+    "profile_url": "https://www.cs.yale.edu/homes/vishnoi/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Webmail",
-    "designation": "",
+    "name": "Amartya Sanyal",
+    "username": "(asanyal)",
+    "designation": "Machine Learning",
+    "domain": "Computer Science",
+    "expertise": [],
     "email": "",
-    "image": "",
-    "profile_url": "https://webmail.iitk.ac.in",
+    "image": "https://www.cse.iitk.ac.in/profileimages/asanyal.jpg",
+    "profile_url": "https://amartya18x.github.io/",
     "source": "scraped"
   },
   {
     "institution": "IIT Kanpur",
-    "name": "Rajbhasha Prakosht",
-    "designation": "",
+    "name": "Pravesh K. Kothari",
+    "username": "(kothari)",
+    "designation": "Theoretical Computer Science",
+    "domain": "Computer Science",
+    "expertise": [],
     "email": "",
-    "image": "",
-    "profile_url": "https://iitk.ac.in/rajbhasha/",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Connect",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/oir/",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "International Relations",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/oir/",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Industry",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/dord/industry-collaboration",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Alumni",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/alumni",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Placement",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://spo.iitk.ac.in/",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Recruitment Portal",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://pingala.iitk.ac.in/IITKFR-0/login",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Tenders",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/tenders-notice",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Admission",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://iitk.ac.in/doaa/pgadmission/",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Announcements",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/announcements-archives",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Departments",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/major-research-areas",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "News",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/news",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Researches",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/list-of-research-highlights",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Home",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/menu-home",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Academics",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/menu-academics",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Research",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/menu-research",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Incubation",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/menu-incubation",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "People",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/menu-people",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Administration",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/menu-administration",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Services",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/menu-services",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Connect",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/menu-connect",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Featured",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/list-of-research-highlights",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "C3iHub Deploys Advanced Security Operations Center (SOC) at SAIL…",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/c3ihub-deploys-advanced-soc-at-sail-bsp",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Class of 2000 Pledges highest ever contribution of ₹100 Crore at…",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/silver-jubilee-reunion-class-of-2000",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Class of 1986 Pledges ₹11 Crore Towards Transformational Campus…",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/reunion-class-of-1986",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "IIT Kanpur Sets Record with 672 Job Offers on Day 1 of 2025–26…",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/day-1-of-2025-26-placement-season",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "IIT Kanpur honoured with the Special Jury Recognition for Consistent…",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://imoc.iitk.ac.in/iitk-news-single.php?newsid=MTEzMg==&page=1",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "IIT Kanpur has won the PLATINUM award in the Academic-Public category",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://imoc.iitk.ac.in/iitk-news-single.php?newsid=MTEyOA==&page=1",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "IIT Kanpur and NMDC Sign MoU to Enhance Cybersecurity and Drive AI/ML…",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/institute-and-nmdc-sign-mou",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "C3iHub Signs MoU with HQ Central Command, Indian Army to Launch…",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/signs-mou-with-hq-central-command",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "SIIC IIT Kanpur Hosts First In-Person Mentors’ Meet 2025",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/first-in-person-mentors-meet-2025",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "IIT Kanpur and Pernod Ricard India Foundation Launch ‘Advaya’ to…",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://iitk.ac.in/advaya-the-plastic-circularity-innovation-launchpad",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "GATE-JAM 2026",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://iitk.ac.in/gate/",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Anti Ragging Committee and Squad Team 2025",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://iitk.ac.in/dosa/data/Anti-ragging-squad-2025-21-07-25.pdf",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Faculty Opportunities - Department of Intelligent Systems (DIS) in…",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/dofa/faculty-advertisement-dis-wsais",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "58th Convocation 2025",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/doaa/convocation/",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "ARIIA Reports",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/ariia-reports",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "REOs Vacancies",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/doad/reo-recruitment",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Staff Vacancies",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/staff-vacancies",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Courses/Conferences/Workshop Webinar/Symposium",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/courses-conferences-workshops",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Applications Are Invited for Internship for Students from Ladakh at…",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/data/Internship-Advertisement-Ladakh-2026-11-03-26.pdf",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Ph.D Admissions in Kotak School of Sustainability: Walk-in Interviews",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/kss/data/KSS_PhD_Walk_in_interview_Advertisement-27-11-25.pdf",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Online Post Graduate Program (PGP)",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://online.iitk.ac.in/",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "VLFM 20th Batch",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://oag.iitk.ac.in/vlmiitk/",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Admission through Olympiad in Academic Year 2025-26 in B.Tech/BS",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://iitk.ac.in/doaa/",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Admission Notice for PhD and MS(By Research) 2025-26-II Semester",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/doaa/pgadmission/",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "COGJET-2025",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.cogjet2025.in/",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "QIP",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://iitk.ac.in/qip/",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "CAT",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "JEE Reports",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/jee-reports",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Faculty",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Innovation & Incubation",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/innovation-incubation",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "International Relations",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/oir/",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Institute",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/institute",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Academics",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/academics-at-iit-kanpur",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "NIRF",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/nirf",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Consulting",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/consulting",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Innovation & Incubation",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/innovation-incubation",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Campus Life",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/faculty-staff-campus-life",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Contact",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/contact-iitk",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Media Coverage",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/media-coverage",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Press Releases",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/press-releases",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Annual Reports",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/annual-reports",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Animal Welfare Cell",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/animalwelfare/",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Campus Directory",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://oag.iitk.ac.in/Tel/",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Internal Complaints Committee",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/wc/internal-complaints-committee/",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "International Relations",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/oir/",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Plan Your Visit",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/visitors",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Login",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://web.iitk.ac.in/user/login",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Right to Information Act",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/public-information",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Tenders",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/tenders",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Vigilance",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/vigilance",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Intranet",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://web.iitk.ac.in/intra-main",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "Public Grievance",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://pgportal.gov.in/",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "In Memoriam",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/in-memoriam",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "English",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/",
-    "source": "scraped"
-  },
-  {
-    "institution": "IIT Kanpur",
-    "name": "हिन्दी",
-    "designation": "",
-    "email": "",
-    "image": "",
-    "profile_url": "https://www.iitk.ac.in/hindi",
+    "image": "https://www.cse.iitk.ac.in/profileimages/kothari.jpg",
+    "profile_url": "https://www.cs.princeton.edu/~kothari/",
     "source": "scraped"
   }
 ]

@@ -9,59 +9,62 @@ BASE_URL = "https://www.iitrpr.ac.in"
 headers = {"User-Agent": "Mozilla/5.0"}
 
 def scrape_iit_ropar():
-    print("Scraping IIT Ropar SAIDE Faculty...")
-    response = requests.get(URL, headers=headers, timeout=30)
-    response.raise_for_status()
-    soup = BeautifulSoup(response.text, "html.parser")
+    print("Scraping IIT Ropar Faculty...")
 
-    faculty_data = []
+    faculty = []
 
-    cards = soup.find_all("div", class_="card")
-    print("Found", len(cards), "faculty cards")
+    try:
+        resp = requests.get(URL, headers=headers, timeout=30)
+        resp.raise_for_status()
+        soup = BeautifulSoup(resp.text, "html.parser")
 
-    for card in cards:
-        try:
-            name = ""
-            designation = ""
-            email = ""
-            image = ""
+        cards = soup.find_all("div", class_="card")
 
-            texts = card.get_text(separator="\n").strip().split("\n")
-            texts = [t.strip() for t in texts if t.strip()]
+        print(f"Found {len(cards)} cards")
 
-            if len(texts) >= 1:
+        for card in cards:
+            try:
+                texts = card.get_text("\n").strip().split("\n")
+                texts = [t.strip() for t in texts if t.strip()]
+
+                if not texts:
+                    continue
+
                 name = texts[0]
-            if len(texts) >= 2:
-                designation = texts[1]
+                designation = texts[1] if len(texts) > 1 else ""
 
-            email_tag = card.find("a", href=True)
-            if email_tag and "mailto:" in email_tag["href"]:
-                email = email_tag["href"].replace("mailto:", "")
+                email = ""
+                email_tag = card.find("a", href=True)
+                if email_tag and "mailto:" in email_tag["href"]:
+                    email = email_tag["href"].replace("mailto:", "")
 
-            img_tag = card.find("img")
-            if img_tag and img_tag.get("src"):
-                image = urljoin(BASE_URL, img_tag["src"])
+                image = ""
+                img = card.find("img")
+                if img:
+                    image = urljoin(BASE_URL, img.get("src", ""))
 
-            if name and ("Dr." in name or "Prof" in name or "Prof." in name):
-                faculty_data.append({
+                faculty.append({
                     "institution": "IIT Ropar",
                     "name": name,
                     "designation": designation,
+                    "domain": "AI & Data Engineering",
+                    "expertise": [],
                     "email": email,
                     "image": image,
-                    "domain": "AI & Data Engineering",
+                    "profile_url": "",
                     "source": "scraped"
                 })
 
-        except Exception as e:
-            print("Error:", e)
+            except Exception:
+                continue
 
-    print("Extracted", len(faculty_data), "faculty members")
+    except Exception as e:
+        print("Error:", e)
+
     with open("iit_ropar_faculty.json", "w", encoding="utf-8") as f:
-        json.dump(faculty_data, f, indent=4, ensure_ascii=False)
+        json.dump(faculty, f, indent=2, ensure_ascii=False)
 
-    print("Saved to iit_ropar_faculty.json")
-    return faculty_data
+    return faculty
 
 
 def run():

@@ -3,60 +3,72 @@ from bs4 import BeautifulSoup
 import json
 from urllib.parse import urljoin
 
-URL = "https://www.iitk.ac.in/cse/people/faculty"
-BASE_URL = "https://www.iitk.ac.in"
+URL = "https://www.cse.iitk.ac.in/pages/Faculty.html"
+BASE_URL = "https://www.cse.iitk.ac.in"
 
-headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+headers = {"User-Agent": "Mozilla/5.0"}
 
 def scrape_iit_kanpur():
-    print("Scraping IIT Kanpur Faculty...")
+    print("Scraping IIT Kanpur Mentors...")
     faculty = []
+
     try:
         resp = requests.get(URL, headers=headers, timeout=30)
-        if resp.status_code == 404:
-            print("Primary URL failed, trying alternate...")
-            resp = requests.get("https://www.iitk.ac.in", headers=headers, timeout=30)
         resp.raise_for_status()
         soup = BeautifulSoup(resp.text, "html.parser")
 
-        cards = soup.select(".faculty-card, .person, .staff, article, li") or []
-        print(f"Found {len(cards)} potential cards")
+        # ✅ Correct selector
+        cards = soup.select("div.team-grid")
+
+        print(f"Found {len(cards)} mentor cards")
 
         for c in cards:
             try:
-                text = c.get_text(separator="\n").strip()
-                if not text:
-                    continue
-                name = text.split("\n")[0].strip()
-                if len(name) < 3 or not any(ch.isalpha() for ch in name):
-                    continue
-                    
-                profile_url = ""
-                a = c.find("a")
-                if a and a.get("href"):
-                    profile_url = urljoin(BASE_URL, a["href"])
+                # Name
+                name = c.find("h5").get_text(strip=True)
 
-                image = ""
-                img = c.find("img")
-                if img and img.get("src"):
-                    image = urljoin(BASE_URL, img["src"])
+                # Username
+                username_tag = c.find("h6")
+                username = username_tag.get_text(strip=True) if username_tag else ""
+
+                # All <p> tags
+                p_tags = c.find_all("p")
+
+                designation = p_tags[0].get_text(strip=True) if len(p_tags) > 0 else ""
+
+                # Remaining paragraphs = expertise
+                expertise = [p.get_text(strip=True) for p in p_tags[1:]]
+
+                # Image
+                img_tag = c.find("img")
+                image = urljoin(BASE_URL, img_tag["src"]) if img_tag else ""
+
+                # Profile URL (parent <a>)
+                parent_a = c.find_parent("a")
+                profile_url = urljoin(BASE_URL, parent_a["href"]) if parent_a else ""
 
                 faculty.append({
                     "institution": "IIT Kanpur",
                     "name": name,
-                    "designation": "",
+                    "username": username,
+                    "designation": designation,
+                    "domain": "Computer Science",
+                    "expertise": expertise,
                     "email": "",
                     "image": image,
                     "profile_url": profile_url,
                     "source": "scraped"
                 })
-            except Exception:
+
+            except Exception as e:
+                print("Error parsing card:", e)
                 continue
 
     except Exception as e:
-        print(f"Error scraping IIT Kanpur: {e}")
+        print("Error:", e)
 
-    print(f"Extracted {len(faculty)} faculty members from IIT Kanpur")
+    print(f"Extracted {len(faculty)} mentors")
+
     with open("iit_kanpur_faculty.json", "w", encoding="utf-8") as f:
         json.dump(faculty, f, indent=2, ensure_ascii=False)
 

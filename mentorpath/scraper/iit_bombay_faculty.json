@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "institution": "IIT Bombay",
+    "name": "Announcements",
+    "designation": "",
+    "domain": "Computer Science and Engineering",
+    "expertise": [],
+    "email": "",
+    "image": "https://www.iitb.ac.in/sites/www.iitb.ac.in/files/styles/news_cards_480x380_/public/2026-03/IITB-TU%20Gloal%20Immersion%20Program_4_0.jpg?itok=L4V4O_WP",
+    "profile_url": "https://www.jaroeducation.com/pages/iit-bombay/e-postgraduate-diploma-in-interaction-design-epgd-ixd-iit-bombay/ ",
+    "source": "scraped"
+  }
+]

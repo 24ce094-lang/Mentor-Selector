@@ -55,7 +55,21 @@ export const mentorSearchService = {
             const hits = response.body.hits.hits;
 
             if (hits.length === 0) {
-                return [];
+                // If OpenSearch returns no hits, fall back to MongoDB so the UI still works
+                const Mentor = (await import('../../models/MentorEnhanced.js')).default;
+                const mongoQuery = {};
+                if (q) {
+                    mongoQuery.$or = [
+                        { name: { $regex: q, $options: 'i' } },
+                        { bio: { $regex: q, $options: 'i' } },
+                        { expertise: { $in: [new RegExp(q, 'i')] } },
+                        { domain: { $regex: q, $options: 'i' } }
+                    ];
+                }
+                if (institute) {
+                    mongoQuery.institution = { $regex: institute, $options: 'i' };
+                }
+                return await Mentor.find(mongoQuery).limit(parseInt(limit)).lean();
             }
 
             // 3. Extract mentor IDs and rank metadata

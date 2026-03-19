@@ -3,7 +3,10 @@ import { reindexAll } from '../../services/search/opensearchSync.service.js';
 
 export async function list(req, res) {
   try {
-    const docs = await mentorService.getMentors({}, { limit: 200 });
+    const { institution, limit } = req.query || {};
+    const query = {};
+    if (institution) query.institution = institution;
+    const docs = await mentorService.getMentors(query, { limit: limit ? Number(limit) : 200 });
     res.json(docs);
   } catch (e) { res.status(500).json({ error: e.message }); }
 }

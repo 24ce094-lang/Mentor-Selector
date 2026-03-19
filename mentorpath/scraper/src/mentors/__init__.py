@@ -1,11 +1,11 @@
 """Mentor module."""
 from .scraper import MentorPathScraper, MentorListScraper
-from .iitb_scraper import run as run_iitb_scraper
+from .iit_bombay_scraper import run as run_iit_bombay_scraper
 from .run_mentors import MentorCollector
 
 __all__ = [
     "MentorPathScraper",
     "MentorListScraper",
-    "run_iitb_scraper",
+    "run_iit_bombay_scraper",
     "MentorCollector"
 ]

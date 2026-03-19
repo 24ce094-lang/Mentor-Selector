@@ -107,23 +107,30 @@ class MentorPipeline:
             Existing mentor record or None
         """
         try:
-            # Check by email or name + institution combination
-            query = {}
-            
             # Use mentors collection
             coll = getattr(db, "mentors")
 
+            # 1) Strongest key: email (if present)
             if mentor.get("email"):
                 existing = coll.find_one({"email": mentor["email"]})
                 if existing:
                     return existing
-            
-            # Check by name and institution
-            existing = coll.find_one({
-                "name": mentor["name"]
-            })
 
-            return existing
+            # 2) Next best: profile URL (if present) - handles many IIT pages
+            profile_url = (mentor.get("profileUrl") or mentor.get("profile_url") or "").strip()
+            if profile_url:
+                existing = coll.find_one({"profileUrl": profile_url})
+                if existing:
+                    return existing
+                existing = coll.find_one({"profile_url": profile_url})
+                if existing:
+                    return existing
+
+            # 3) Fallback: name + institution (prevents cross-IIT overwrites)
+            return coll.find_one({
+                "name": mentor["name"],
+                "institution": mentor.get("institution", "")
+            })
         except Exception as e:
             logger.error(f"Error checking duplicate: {e}")
             return None

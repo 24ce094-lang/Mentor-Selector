@@ -9,50 +9,55 @@ import json
 
 URL = "https://cse.iiti.ac.in/faculty.php"
 
-def scrape_iit_indore_cse():
-    print("Scraping IIT Indore CSE Faculty...")
+def scrape_iit_indore():
+    print("Scraping IIT Indore Faculty...")
 
     options = Options()
-    options.add_argument("--headless")
+    options.add_argument("--headless=new")
 
-    service = Service(ChromeDriverManager().install())
-    driver = webdriver.Chrome(service=service, options=options)
-
+    driver = webdriver.Chrome(service=Service(ChromeDriverManager().install()), options=options)
     driver.get(URL)
 
     wait = WebDriverWait(driver, 20)
     wait.until(EC.presence_of_element_located((By.CLASS_NAME, "cardnew")))
 
-    faculty_data = []
-
+    faculty = []
     cards = driver.find_elements(By.CLASS_NAME, "cardnew")
-    print(f"Found {len(cards)} faculty cards")
+
+    print(f"Found {len(cards)} cards")
 
     for card in cards:
         try:
             name = card.find_element(By.TAG_NAME, "h3").text.strip()
             designation = card.find_element(By.TAG_NAME, "span").text.strip()
-            link = card.find_element(By.TAG_NAME, "a").get_attribute("href")
+            profile_url = card.find_element(By.TAG_NAME, "a").get_attribute("href")
 
-            faculty_data.append({
+            faculty.append({
+                "institution": "IIT Indore",
                 "name": name,
                 "designation": designation,
-                "profile_url": link,
-                "institution": "IIT Indore",
+                "domain": "Computer Science and Engineering",
+                "expertise": [],
+                "email": "",
+                "image": "",
+                "profile_url": profile_url,
                 "source": "scraped"
             })
 
-        except Exception as e:
-            print("Skipping one card:", e)
+        except Exception:
             continue
 
-    print(f"Extracted {len(faculty_data)} faculty members")
-    with open("iit_indore_cse_faculty.json", "w", encoding="utf-8") as f:
-        json.dump(faculty_data, f, indent=4, ensure_ascii=False)
-
-    print("Saved to iit_indore_cse_faculty.json")
     driver.quit()
-    return faculty_data
+
+    with open("iit_indore_faculty.json", "w", encoding="utf-8") as f:
+        json.dump(faculty, f, indent=2, ensure_ascii=False)
+
+    return faculty
+
+
+def scrape_iit_indore_cse():
+    """Backward-compatible alias used by older orchestration code."""
+    return scrape_iit_indore()
 
 
 def run():
@@ -61,4 +66,4 @@ def run():
 
 
 if __name__ == "__main__":
-    scrape_iit_indore_cse()
+    scrape_iit_indore()

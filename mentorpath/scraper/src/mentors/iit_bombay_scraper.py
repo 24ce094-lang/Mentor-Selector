@@ -45,6 +45,8 @@ def scrape_iit_bombay():
                     "institution": "IIT Bombay",
                     "name": name,
                     "designation": "",
+                    "domain": "Computer Science and Engineering",
+                    "expertise": [],
                     "email": "",
                     "image": image,
                     "profile_url": profile_url,

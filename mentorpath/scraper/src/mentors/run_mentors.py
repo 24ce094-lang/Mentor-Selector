@@ -8,13 +8,13 @@ import json
 from typing import List, Dict, Any
 
 from src.common.logger import get_logger
-from src.mentors.iitb_scraper import run as run_iitb_scraper
-from src.mentors.iitr_scraper import run as run_iitr_scraper
+from src.mentors.iit_bombay_scraper import run as run_iitb_scraper
 from src.mentors.iitgn_scraper import run as run_iitgn_scraper
 from src.mentors.iit_bombay_scraper import run as run_iit_bombay_scraper
 from src.mentors.iit_indore_cse_scraper import run as run_iit_indore_scraper
 from src.mentors.iit_kanpur_scraper import run as run_iit_kanpur_scraper
 from src.mentors.iit_jammu_faculty_scraper import run as run_iit_jammu_scraper
+from src.mentors.iit_roorkee_scraper import run as run_iit_roorkee_scraper
 from src.mentors.iit_ropar_scraper import run as run_iit_ropar_scraper
 from src.mentors.iitbbs_faculty_scraper import run as run_iitbbs_scraper
 from src.mentors.iitism_faculty_scraper import run as run_iitism_scraper
@@ -32,11 +32,6 @@ class MentorCollector:
             {
                 "name": "IIT Bombay",
                 "scraper": run_iitb_scraper,
-                "enabled": True
-            },
-            {
-                "name": "IIT Roorkee",
-                "scraper": run_iitr_scraper,
                 "enabled": True
             },
             {
@@ -62,6 +57,11 @@ class MentorCollector:
             {
                 "name": "IIT Jammu",
                 "scraper": run_iit_jammu_scraper,
+                "enabled": True
+            },
+            {
+                "name": "IIT Roorkee",
+                "scraper": run_iit_roorkee_scraper,
                 "enabled": True
             },
             {

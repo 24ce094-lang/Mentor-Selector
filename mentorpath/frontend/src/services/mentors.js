@@ -5,7 +5,7 @@ export const mentorService = {
     return api.get('/mentors', { params: filters });
   },
 
-  searchMentors: async (q = null, institute = null, limit = 20) => {
+  searchMentors: async (q = null, institute = null, limit = 1000) => {
     // Falls back to MongoDB if query is completely empty to simulate regular fetch behavior
     if (!q && !institute) {
       return api.get('/mentors', { params: { limit } });
