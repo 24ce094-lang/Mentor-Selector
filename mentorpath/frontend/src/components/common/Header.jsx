@@ -1,32 +1,46 @@
 import React from 'react';
+import { Link, useLocation } from 'react-router-dom';
 import '../../styles/components/header.css';
 
 const Header = ({ user, onLogout }) => {
+  const location = useLocation();
+
+  const navItems = [
+    { label: 'Domains', to: '/domains' },
+    { label: 'Mentors', to: '/mentors' },
+    { label: 'Courses', to: '/courses' },
+    { label: 'Certifications', to: '/certifications' },
+  ];
+
   return (
     <header className="header">
       <div className="header-container">
-        <div className="header-logo">
-          <h1>MentorPath</h1>
-        </div>
+        <Link to="/" className="header-logo">
+          MentorPath
+        </Link>
+
         <nav className="header-nav">
           <ul className="nav-list">
-            <li><a href="/">Home</a></li>
-            <li><a href="/domains">Domain Discovery</a></li>
-            <li><a href="/courses">Courses</a></li>
-            <li><a href="/mentors">Mentors</a></li>
-            <li><a href="/certifications">Certifications & Exams</a></li>
+            {navItems.map((item) => (
+              <li key={item.to}>
+                <Link to={item.to} className={location.pathname.startsWith(item.to) ? 'is-active' : ''}>
+                  {item.label}
+                </Link>
+              </li>
+            ))}
           </ul>
         </nav>
+
         <div className="header-user">
           {user ? (
             <>
-              <span>{user.name}</span>
-              <button onClick={onLogout}>Logout</button>
+              <span className="header-user-name">{user.name}</span>
+              <button type="button" className="header-outline-btn" onClick={onLogout}>Logout</button>
             </>
           ) : (
             <>
-              <a href="/login" className="btn-login">Login</a>
-              <a href="/signup" className="btn-signup">Sign Up</a>
+              <Link to="/login" className="btn-login">Login</Link>
+              <Link to="/signup" className="btn-signup">Sign Up</Link>
             </>
           )}
         </div>

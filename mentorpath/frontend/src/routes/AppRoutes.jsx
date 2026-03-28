@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import Home from '../pages/Home';
 import Dashboard from '../pages/Dashboard';
 import DomainDiscovery from '../pages/DomainDiscovery';
@@ -11,10 +11,17 @@ import Profile from '../pages/Profile';
 import Login from '../pages/Login';
 import Signup from '../pages/Signup';
 import DomainDetails from '../pages/DomainDetails';
+import Header from '../components/common/Header';
+import Footer from '../components/common/Footer';
 
-const AppRoutes = () => {
+const AppLayout = ({ user, onLogout }) => {
+  const location = useLocation();
+  const hideShellRoutes = ['/', '/login', '/signup'];
+  const hideShell = hideShellRoutes.includes(location.pathname);
+
   return (
-    <Router>
+    <>
+      {!hideShell ? <Header user={user} onLogout={onLogout} /> : null}
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/login" element={<Login />} />
@@ -29,6 +36,15 @@ const AppRoutes = () => {
         <Route path="/profile" element={<Profile />} />
         <Route path="*" element={<Navigate to="/" />} />
       </Routes>
+      {!hideShell ? <Footer /> : null}
+    </>
+  );
+};
+
+const AppRoutes = ({ user, onLogout }) => {
+  return (
+    <Router>
+      <AppLayout user={user} onLogout={onLogout} />
     </Router>
   );
 };

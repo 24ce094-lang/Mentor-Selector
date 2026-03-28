@@ -1,28 +1,44 @@
 import React from 'react';
 import '../styles/pages/dashboard.css';
 
+const stats = [
+  { label: 'Active courses', value: '5' },
+  { label: 'Completed courses', value: '12' },
+  { label: 'Certificates earned', value: '8' },
+  { label: 'Learning streak', value: '15 days' },
+];
+
 const DashboardPage = () => {
   return (
-    <main className="dashboard-page">
-      <h1>Dashboard</h1>
-      <div className="dashboard-grid">
-        <div className="dashboard-card">
-          <h3>Active Courses</h3>
-          <p>5</p>
+    <main className="catalog-page dashboard-page-upgraded">
+      <section className="catalog-hero">
+        <div className="catalog-hero-copy">
+          <p className="catalog-eyebrow">Dashboard</p>
+          <h1>Turn progress into a cleaner, more motivating overview.</h1>
+          <p>
+            This dashboard now fits the same professional visual system as the rest of MentorPath while keeping the information easy to scan.
+          </p>
         </div>
-        <div className="dashboard-card">
-          <h3>Completed Courses</h3>
-          <p>12</p>
+
+        <div className="catalog-hero-panel">
+          <span className="catalog-panel-label">Progress snapshot</span>
+          <ul className="catalog-check-list">
+            <li>Track learning activity</li>
+            <li>Review completed work</li>
+            <li>Keep momentum visible</li>
+          </ul>
         </div>
-        <div className="dashboard-card">
-          <h3>Certificates Earned</h3>
-          <p>8</p>
-        </div>
-        <div className="dashboard-card">
-          <h3>Learning Streak</h3>
-          <p>15 days</p>
-        </div>
-      </div>
+      </section>
+
+      <section className="dashboard-stats-grid">
+        {stats.map((item) => (
+          <article key={item.label} className="catalog-card dashboard-stat-card">
+            <span className="catalog-card-tag">Metric</span>
+            <h3>{item.value}</h3>
+            <p>{item.label}</p>
+          </article>
+        ))}
+      </section>
     </main>
   );
 };

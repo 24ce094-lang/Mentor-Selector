@@ -1,5 +1,5 @@
-import React, { useState, useEffect } from 'react';
-import { useParams, Link } from 'react-router-dom';
+import React, { useEffect, useState } from 'react';
+import { Link, useParams } from 'react-router-dom';
 import { domainDiscoveryService } from '../services/domainDiscovery';
 import '../styles/pages/domainDetails.css';
 
@@ -29,96 +29,124 @@ const DomainDetails = () => {
 
   if (loading) {
     return (
-      <div className="domain-details-container loading-state">
-        <div className="loader"></div>
-        <p>Fetching the latest roadmap for {name}...</p>
-      </div>
+      <main className="catalog-page">
+        <section className="catalog-state-card">
+          <h2>Loading roadmap</h2>
+          <p>Fetching the latest roadmap for {name}.</p>
+        </section>
+      </main>
     );
   }
 
   if (error) {
     return (
-      <div className="domain-details-container error-state">
-        <h2>Oops!</h2>
-        <p>{error}</p>
-        <Link to="/domains" className="back-btn">Back to Domains</Link>
-      </div>
+      <main className="catalog-page">
+        <section className="catalog-state-card catalog-state-card-error">
+          <h2>Unable to load domain</h2>
+          <p>{error}</p>
+          <Link to="/domains" className="domain-back-link">Back to domains</Link>
+        </section>
+      </main>
     );
   }
 
   if (!domain) return null;
 
   return (
-    <div className="domain-details-container">
-      <header className="hero-section">
-        <h1>{domain.name}</h1>
-        <p className="intro-text">{domain.introduction || domain.description}</p>
-      </header>
+    <main className="catalog-page domain-detail-page">
+      <section className="catalog-hero domain-detail-hero">
+        <div className="catalog-hero-copy">
+          <p className="catalog-eyebrow">Domain roadmap</p>
+          <h1>{domain.name}</h1>
+          <p>{domain.introduction || domain.description}</p>
+        </div>
 
-      <div className="details-grid">
-        <section className="main-content">
-          <h2 className="section-title">Learning Roadmap</h2>
-          <div className="roadmap-container">
-            {domain.roadmap && domain.roadmap.map((step, index) => (
-              <div key={index} className="roadmap-card">
-                <h3>{step.title}</h3>
-                <p>{step.description}</p>
-                <div className="resource-list">
-                  {step.resources && step.resources.map((res, ridx) => (
-                    <a 
-                      key={ridx} 
-                      href={res.link} 
-                      target="_blank" 
-                      rel="noopener noreferrer" 
-                      className="resource-link"
-                      title={`Open ${res.name} on ${res.platform}`}
-                    >
-                      {res.name} ({res.platform})
-                    </a>
-                  ))}
+        <div className="catalog-hero-panel">
+          <span className="catalog-panel-label">Quick overview</span>
+          <ul className="catalog-check-list">
+            <li>{domain.prerequisites?.length || 0} prerequisite areas</li>
+            <li>{domain.current_trends?.length || 0} current trends</li>
+            <li>{domain.job_roles?.length || 0} common job roles</li>
+          </ul>
+        </div>
+      </section>
+
+      <section className="domain-detail-layout">
+        <div className="domain-main-column">
+          <article className="catalog-card domain-feature-card">
+            <span className="catalog-card-tag">Roadmap</span>
+            <h3>Learning roadmap</h3>
+            <div className="domain-roadmap-list">
+              {domain.roadmap?.map((step, index) => (
+                <div key={`${step.title}-${index}`} className="domain-roadmap-step">
+                  <div className="domain-roadmap-index">0{index + 1}</div>
+                  <div>
+                    <h4>{step.title}</h4>
+                    <p>{step.description}</p>
+                    {step.resources?.length ? (
+                      <div className="domain-resource-list">
+                        {step.resources.map((resource, resourceIndex) => (
+                          <a
+                            key={`${resource.name}-${resourceIndex}`}
+                            href={resource.link}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="domain-resource-link"
+                          >
+                            {resource.name} ({resource.platform})
+                          </a>
+                        ))}
+                      </div>
+                    ) : null}
+                  </div>
                 </div>
-              </div>
-            ))}
-          </div>
-          
-          <div style={{ marginTop: '3rem' }}>
-            <h2 className="section-title">Future Scope</h2>
-            <div className="info-card">
-              <p>{domain.future_scope}</p>
-            </div>
-          </div>
-        </section>
-
-        <aside className="sidebar">
-          <div className="info-card">
-            <h4>Prerequisites</h4>
-            <div className="tag-list">
-              {domain.prerequisites && domain.prerequisites.map((item, idx) => (
-                <span key={idx} className="tag">{item}</span>
               ))}
             </div>
-          </div>
+          </article>
 
-          <div className="info-card">
-            <h4>Current Trends</h4>
-            <div className="tag-list">
-              {domain.current_trends && domain.current_trends.map((trend, idx) => (
-                <span key={idx} className="tag">{trend}</span>
+          <article className="catalog-card domain-feature-card">
+            <span className="catalog-card-tag">Opportunity</span>
+            <h3>Future scope</h3>
+            <p>{domain.future_scope}</p>
+          </article>
+        </div>
+
+        <aside className="domain-side-column">
+          <article className="catalog-card domain-side-card">
+            <span className="catalog-card-tag">Prerequisites</span>
+            <div className="mentor-chip-row">
+              {domain.prerequisites?.map((item, index) => (
+                <span key={`${item}-${index}`} className="mentor-chip">
+                  {item}
+                </span>
               ))}
             </div>
-          </div>
+          </article>
 
-          <div className="info-card">
-            <h4>Common Job Roles</h4>
-            <div className="tag-list">
-              {domain.job_roles && domain.job_roles.map((role, idx) => (
-                <span key={idx} className="tag">{role}</span>
+          <article className="catalog-card domain-side-card">
+            <span className="catalog-card-tag">Current trends</span>
+            <div className="mentor-chip-row">
+              {domain.current_trends?.map((item, index) => (
+                <span key={`${item}-${index}`} className="mentor-chip">
+                  {item}
+                </span>
               ))}
             </div>
-          </div>
+          </article>
+
+          <article className="catalog-card domain-side-card">
+            <span className="catalog-card-tag">Job roles</span>
+            <div className="mentor-chip-row">
+              {domain.job_roles?.map((item, index) => (
+                <span key={`${item}-${index}`} className="mentor-chip">
+                  {item}
+                </span>
+              ))}
+            </div>
+          </article>
         </aside>
-      </div>
-    </div>
+      </section>
+    </main>
   );
 };
 

@@ -2,8 +2,6 @@ import React from 'react';
 import { Provider } from 'react-redux';
 import store from './store';
 import AppRoutes from './routes/AppRoutes';
-import Header from './components/common/Header';
-import Footer from './components/common/Footer';
 import './styles/index.css';
 
 function App() {
@@ -17,9 +15,7 @@ function App() {
   return (
     <Provider store={store}>
       <div className="app">
-        <Header user={user} onLogout={handleLogout} />
-        <AppRoutes />
-        <Footer />
+        <AppRoutes user={user} onLogout={handleLogout} />
       </div>
     </Provider>
   );

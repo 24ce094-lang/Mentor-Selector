@@ -1,45 +1,150 @@
-/* Mentors Page Styles */
+@import './domains.css';
 
-.mentors-page {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 40px 20px;
-}
-
-.mentors-page h1 {
-  font-size: 2.5rem;
-  color: #1f2937;
-  margin-bottom: 32px;
-  font-weight: 700;
-}
-
-.mentor-filters {
+.mentor-metric-stack {
   display: grid;
-  grid-template-columns: 1fr 200px;
   gap: 16px;
-  margin-bottom: 32px;
+  margin-top: 22px;
 }
 
-.mentor-filters input,
-.mentor-filters select {
-  padding: 14px;
-  border: 1px solid #e5e7eb;
-  border-radius: 8px;
-  font-size: 1rem;
+.mentor-metric-stack div {
+  padding: 16px 18px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.mentor-metric-stack strong {
+  display: block;
+  font-family: 'Sora', sans-serif;
+  font-size: 1.2rem;
+  color: #ffffff;
+}
+
+.mentor-metric-stack span {
+  display: block;
+  margin-top: 4px;
+  color: rgba(226, 232, 240, 0.74);
 }
 
 .mentor-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-  gap: 24px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
 }
 
-@media (max-width: 768px) {
-  .mentor-filters {
-    grid-template-columns: 1fr;
-  }
+.mentor-directory-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 26px;
+  border-radius: 28px;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  background: rgba(255, 255, 255, 0.86);
+  box-shadow: 0 22px 60px rgba(15, 23, 42, 0.06);
+}
 
+.mentor-card-top {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.mentor-directory-image,
+.mentor-directory-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 22px;
+  flex-shrink: 0;
+}
+
+.mentor-directory-image {
+  object-fit: cover;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+}
+
+.mentor-directory-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1d4ed8 0%, #0f172a 100%);
+  color: #ffffff;
+  font-family: 'Sora', sans-serif;
+  font-weight: 700;
+}
+
+.mentor-directory-badge {
+  display: inline-flex;
+  margin-bottom: 10px;
+  padding: 0.45rem 0.7rem;
+  border-radius: 999px;
+  background: rgba(37, 99, 235, 0.08);
+  color: #2563eb;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.mentor-directory-meta h2 {
+  font-family: 'Sora', sans-serif;
+  font-size: 1.15rem;
+  color: #0f172a;
+}
+
+.mentor-directory-meta p,
+.mentor-directory-details,
+.mentor-directory-bio,
+.mentor-directory-footer span {
+  color: #64748b;
+}
+
+.mentor-directory-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 0.92rem;
+}
+
+.mentor-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.mentor-chip {
+  padding: 0.5rem 0.75rem;
+  border-radius: 999px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.mentor-directory-bio {
+  line-height: 1.75;
+}
+
+.mentor-directory-footer {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid rgba(148, 163, 184, 0.18);
+}
+
+.mentor-directory-footer a {
+  color: #2563eb;
+  font-weight: 800;
+}
+
+@media (max-width: 1024px) {
   .mentor-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .mentor-directory-card {
+    padding: 22px;
+    border-radius: 24px;
+  }
+
+  .mentor-card-top {
+    align-items: flex-start;
   }
 }
